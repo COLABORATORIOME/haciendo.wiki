@@ -9,18 +9,15 @@ Este espacio está enfocado en introducir de una forma teórico-práctica al man
 - introducción a las máquinas (30m) 
 - experiencia práctica con objetos en elaboración (1:30m)
 
-
 ## Laboratorio de maderas (8h)
 
+Se constituye como un espacio de formación grupal donde se construirá de cero un objeto sencillo (silla, butaca, mesa, entre otros), usando en su mayoría material reciclado (estibas). Tanto los retos de elaboración como la cantidad de objetos serán consensuadas entre el grupo, incentivando a la creación colectiva.   
+
 - Diseño de un objeto (2h)
-- Corte y proyección del material (2h)
+- Desmontaje, proyección y corte del material (2h)
 - ensamblaje de piezas (2h)
 - acabados (2h) 
-
-
-
-
-
+- tiempo extra de taller (3h)
 
 # REFERENTES
 
@@ -62,33 +59,6 @@ Silla inclinación. nivel 2 http://www.instructables.com/id/pallet-wood-armchair
 
 ------
 
-Silla cnc/corte láser
-http://www.instructables.com/id/Puzzle-Chair/
-
-![](http://cdn.instructables.com/F4O/B5F0/IK4AIWLY/F4OB5F0IK4AIWLY.MEDIUM.jpg)
-
------
-
-Silla corte laser/carpinteria. unido con zip tie http://www.instructables.com/id/Zip-Tie-Lounge-Chair/
-
- ![](http://cdn.instructables.com/FX3/1HRU/HRKR0D8H/FX31HRUHRKR0D8H.LARGE.jpg)
-
------
-
-http://www.thingiverse.com/thing:338
-
-![](http://thingiverse-production-new.s3.amazonaws.com/renders/4f/b6/e1/22/62/3319486521_4c64a8d5cf_o_display_large_preview_featured.jpg)
-
------
-
-http://www.instructables.com/id/P9C-Chair-made-with-CNC-Router/
-![](http://cdn.instructables.com/F4X/L8U1/HUB6LFKW/F4XL8U1HUB6LFKW.MEDIUM.jpg)
-
------
-
-http://www.thingiverse.com/thing:284091
-![](http://thingiverse-production-new.s3.amazonaws.com/renders/ea/57/c7/9a/e8/DSC_8044_preview_featured.jpg)
-
 **Mesas**
 
 Mesa ensamble simple http://www.instructables.com/id/Potting-Table-Sturdy-and-Simple/
@@ -100,20 +70,6 @@ Mesa ensamble simple http://www.instructables.com/id/Potting-Table-Sturdy-and-Si
 Apoyo de mesa con impresión 3D http://www.instructables.com/id/Kinda-3d-printed-table/
 
 ![](http://cdn.instructables.com/FF3/WMI6/I95GWDW8/FF3WMI6I95GWDW8.MEDIUM.jpg)
-
------
-
-mesa ensamble 3d http://www.thingiverse.com/thing:101418
-
-![](http://thingiverse-production-new.s3.amazonaws.com/renders/ab/1a/54/fb/7c/DT_C_preview_featured.jpg)
-
-### Materiales
-
-100 gramos en impresión 3D 8h 10m 
-
-16mts listón 3/8 
-
-1 tabla de triplex 3mm 1m x 1m
 
 -----
 

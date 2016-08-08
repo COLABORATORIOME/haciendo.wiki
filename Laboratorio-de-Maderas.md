@@ -49,7 +49,7 @@ Butaco cnc/corte laser/carpinteria. http://www.thingiverse.com/thing:120229
 
 ### Materiales 
 
-5 laminas de 35x25cms 
+2 laminas de 35x25cms 1 de 25x50cms 
 
 -----
 
@@ -64,12 +64,6 @@ Silla inclinación. nivel 2 http://www.instructables.com/id/pallet-wood-armchair
 Mesa ensamble simple http://www.instructables.com/id/Potting-Table-Sturdy-and-Simple/
 
 ![](http://cdn.instructables.com/FFV/QICJ/ION4IFXC/FFVQICJION4IFXC.MEDIUM.jpg)
-
------
-
-Apoyo de mesa con impresión 3D http://www.instructables.com/id/Kinda-3d-printed-table/
-
-![](http://cdn.instructables.com/FF3/WMI6/I95GWDW8/FF3WMI6I95GWDW8.MEDIUM.jpg)
 
 -----
 
@@ -112,18 +106,6 @@ Estanteria http://www.instructables.com/id/Interlockingintertwining-Crate-Shelve
 Apoyo laptop http://www.instructables.com/id/Wood-Laptop-Stand-For-Desktop-With-Fans-And-Stuff/
 
 ![](http://cdn.instructables.com/FB2/O2MU/HYMT1NWA/FB2O2MUHYMT1NWA.MEDIUM.jpg)
-
------
-
-https://www.thingiverse.com/thing:1279926
-
-![](http://thingiverse-production-new.s3.amazonaws.com/renders/ea/5e/52/2c/d2/04e4e2c6d241f6ee95cc749637591661_preview_featured.jpg)
-
------
-
-https://www.thingiverse.com/thing:1279971
-
-![](http://thingiverse-production-new.s3.amazonaws.com/renders/b4/ee/5f/f7/c7/5ed9f07e31a3b147bcfe3b318e66e42b_preview_featured.jpg)
 
 -----
 

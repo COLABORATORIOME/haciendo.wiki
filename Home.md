@@ -1,1 +1,1 @@
-Welcome to the haciendo wiki!
+* Welcome to the haciendo wiki!

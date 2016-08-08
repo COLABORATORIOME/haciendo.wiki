@@ -2,12 +2,13 @@
 
 ## inducción a maderas (inducción al taller 3h)
 
-Este espacio está enfocado en introducir de una forma teórico-práctica al manejo de máquinas y herramientas que se usan habitualmente trabajando con maderas. Al final los participantes podrán colaborar con la construcción de mobiliario o "cosas" del colaboratorio aplicando lo aprendido. 
+Este espacio está enfocado en introducir de una forma teórico-práctica al manejo de máquinas (caladora de mano, caladora de banco, sierra de mano, taladro) y herramientas (martillo, serrucho, flexometro, etc) que se usan habitualmente trabajando con maderas. Al final los participantes podrán colaborar con la construcción de mobiliario o "cosas" del colaboratorio practicando y familiarizándose con las máquinas. 
 
 - seguridad básica 
 - introducción a las herramientas del taller (30m) 
 - introducción a las máquinas (30m) 
 - experiencia práctica con objetos en elaboración (1:30m)
+
 
 ## Laboratorio de maderas (8h)
 
@@ -188,20 +189,3 @@ http://www.instructables.com/file/FWABCD9HW0FV44N/
 -----
 
 ![](https://paletsymuebles.com/wp-content/uploads/2015/08/tumbona-035.jpg)
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
-
-  

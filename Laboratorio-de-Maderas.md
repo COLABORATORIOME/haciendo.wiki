@@ -9,7 +9,7 @@ Este espacio está enfocado en introducir de una forma teórico-práctica al man
 - introducción a las máquinas (30m) 
 - experiencia práctica con objetos en elaboración (1:30m)
 
-## Laboratorio de maderas (8h)
+## Laboratorio de maderas (11h)
 
 Se constituye como un espacio de formación grupal donde se construirá de cero un objeto sencillo (silla, butaca, mesa, entre otros), usando en su mayoría material reciclado (estibas). Tanto los retos de elaboración como la cantidad de objetos serán consensuadas entre el grupo, incentivando a la creación colectiva.   
 

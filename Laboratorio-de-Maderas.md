@@ -1,6 +1,6 @@
 # ACTIVIDADES
 
-## inducción a maderas (inducción al taller 3h)
+## Inducción a maderas (inducción al taller 3h)
 
 Este espacio está enfocado en introducir de una forma teórico-práctica al manejo de máquinas (caladora de mano, caladora de banco, sierra de mano, taladro) y herramientas (martillo, serrucho, flexometro, etc) que se usan habitualmente trabajando con maderas. Al final los participantes podrán colaborar con la construcción de mobiliario o "cosas" del colaboratorio practicando y familiarizándose con las máquinas. 
 

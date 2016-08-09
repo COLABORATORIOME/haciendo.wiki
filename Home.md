@@ -15,6 +15,7 @@ El hacer da inicio al colaboratorio con preguntas sobre el habitar y construir u
 
 **Temario**
 
++ [Laboratorio de maderas](https://github.com/COLABORATORIOME/haciendo/wiki/Laboratorio-de-Maderas)
 + [Carpinteria y diseño de mobiliario digital (cnc-corte láser-3D)](https://github.com/elcolaboratorio/haciendo/wiki/Carpinteria-y-dise%C3%B1o-de-mobilario-digital/) 
 + [Robótica y computación física](https://github.com/elcolaboratorio/haciendo/wiki/rob%C3%B3tica-y-computaci%C3%B3n-f%C3%ADsica). 
 + [Agricultura y biología abierta (biolab)](https://github.com/elcolaboratorio/haciendo/wiki/Agricultura-y-biolog%C3%ADa-abierta)

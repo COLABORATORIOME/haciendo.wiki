@@ -11,7 +11,7 @@ Este espacio está enfocado en introducir de una forma teórico-práctica al man
 
 ## Laboratorio de maderas (11h)
 
-Se constituye como un espacio de formación grupal donde se construirá de cero un objeto sencillo (silla, butaca, mesa, entre otros), usando en su mayoría material reciclado (estibas). Tanto los retos de elaboración como la cantidad de objetos serán consensuadas entre el grupo, incentivando a la creación colectiva.   
+Se constituye como un espacio de formación grupal donde se construirá de cero un objeto sencillo (silla, butaca, mesa, entre otros), usando en su mayoría material reciclado (estibas). Tanto los roles de elaboración como la cantidad de objetos a producir serán consensuadas entre el grupo, incentivando a la creación y trabajo colectivo.   
 
 - Diseño de un objeto (2h)
 - Desmontaje, proyección y corte del material (2h)

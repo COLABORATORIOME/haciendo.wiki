@@ -1,6 +1,6 @@
 # ACTIVIDADES
 
-## inducción al FABLAB - prototipado digital (inducción al taller 3h)
+## inducción al FABLAB - prototipado digital (3h)
 
 Se acercará a los participantes a conceptos y procedimientos de creación y prototipado en un FABLAB, haciendo un recorrido por las máquinas, procedimientos y partes como también por el software usado para este fin. Se muestran ejemplos de calidades de impresión y corte como objetos terminados, en proceso y funcionales.  
 

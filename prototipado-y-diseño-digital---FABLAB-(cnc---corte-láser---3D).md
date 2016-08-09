@@ -14,7 +14,7 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 ### corte láser y cnc
 
 - control de la máquina de Corte y proyección del material (2h)
-- Diseño en inkscape (2h)
+- diseño en inkscape (2h)
 - Modelos y mejoras al diseño (2h)
 - corte y ensamblaje (2h) 
 - práctica (2h)
@@ -26,6 +26,12 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 - Modelos y mejoras al diseño (2h)
 - impresión piezas (4h)
 
+-----
+# GUIAS EJEMPLOS
+
+http://www.thingiverse.com/
+
+-----
 
 # REFERENTES
 

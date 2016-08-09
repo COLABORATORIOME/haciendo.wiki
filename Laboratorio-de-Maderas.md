@@ -22,6 +22,7 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 # GUIAS
 
 http://ecoinventos.com/planos-construir-muebles-madera/
+tocomadera.org/manuales/
 ![](http://i0.wp.com/ecoinventos.com/wp-content/uploads/2016/06/Mesa-de-estudio.jpg?w=588)
 
 # TUTORIALES

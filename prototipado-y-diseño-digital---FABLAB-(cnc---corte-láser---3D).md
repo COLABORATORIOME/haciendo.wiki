@@ -29,10 +29,11 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 -----
 # GUIAS EJEMPLOS
 
-http://www.thingiverse.com/
+3D objetos - http://www.thingiverse.com/
 
-http://www.instructables.com/id/10-Tips-and-Tricks-for-Laser-Engraving-and-Cutting/?ALLSTEPS
+tips gravado laser http://www.instructables.com/id/10-Tips-and-Tricks-for-Laser-Engraving-and-Cutting/?ALLSTEPS
 
+proyectos con corte láser http://www.wired.com/2013/02/10-laser-cutter-projects/
 -----
 
 # REFERENTES
@@ -111,6 +112,14 @@ https://www.thingiverse.com/thing:1279926
 https://www.thingiverse.com/thing:1279971
 
 ![](http://thingiverse-production-new.s3.amazonaws.com/renders/b4/ee/5f/f7/c7/5ed9f07e31a3b147bcfe3b318e66e42b_preview_featured.jpg)
+
+-----
+
+casa de pájaro https://www.epiloglaser.com/resources/sample-club/birdhouse-laser-cutting.htm
+
+![](https://www.epiloglaser.com/assets/img/resources/sc/birdhouse_07.jpg)
+
+
 
 
 

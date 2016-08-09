@@ -19,7 +19,12 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 - acabados (2h) 
 - tiempo extra de taller (3h)
 
-# REFERENTES
+# GUIAS
+
+http://ecoinventos.com/planos-construir-muebles-madera/
+![](http://i0.wp.com/ecoinventos.com/wp-content/uploads/2016/06/Mesa-de-estudio.jpg?w=588)
+
+# TUTORIALES
 
 ## Sillas
 

@@ -27,13 +27,18 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 - impresión piezas (4h)
 
 -----
+
 # GUIAS EJEMPLOS
 
-3D objetos - http://www.thingiverse.com/
+3D objetos
+http://www.thingiverse.com/
 
-tips gravado laser http://www.instructables.com/id/10-Tips-and-Tricks-for-Laser-Engraving-and-Cutting/?ALLSTEPS
+tips gravado laser - 
+http://www.instructables.com/id/10-Tips-and-Tricks-for-Laser-Engraving-and-Cutting/?ALLSTEPS
 
-proyectos con corte láser http://www.wired.com/2013/02/10-laser-cutter-projects/
+proyectos con corte láser 
+http://www.wired.com/2013/02/10-laser-cutter-projects/
+
 -----
 
 # REFERENTES

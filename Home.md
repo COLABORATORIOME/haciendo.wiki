@@ -16,15 +16,15 @@ El hacer-pensar el Colaboratorio da inicio al Colaboratorio con preguntas sobre 
 **Temario**
 
 + [Laboratorio de maderas](https://github.com/COLABORATORIOME/haciendo/wiki/Laboratorio-de-Maderas)
-+ [Carpinteria y diseño de mobiliario digital (cnc-corte láser-3D)](https://github.com/elcolaboratorio/haciendo/wiki/Carpinteria-y-dise%C3%B1o-de-mobilario-digital/) 
-+ [Robótica y computación física](https://github.com/elcolaboratorio/haciendo/wiki/rob%C3%B3tica-y-computaci%C3%B3n-f%C3%ADsica). 
-+ [Agricultura y biología abierta (biolab)](https://github.com/elcolaboratorio/haciendo/wiki/Agricultura-y-biolog%C3%ADa-abierta)
++ [Carpinteria y diseño de mobiliario digital (cnc-corte láser-3D)]() 
++ [Robótica y computación física](). 
++ [Agricultura y biología abierta (biolab)]()
 + Neoalquimia (biolab)
-+ [Biolab](https://github.com/elcolaboratorio/haciendo/wiki/biolab)
++ [Biolab]()
 + Diseño textil y electro-téxtiles (wearable).
 + Lenguaje audiovisual, video-fotografía, internet.
 + Técnicas gráficas. Narrativas, fanzinoteca. 
 + Programación, visualización y videojuegos.
-+ [Electrónica y programación de microcontroladores.](https://github.com/elcolaboratorio/haciendo/wiki/Electr%C3%B3nica-y-programaci%C3%B3n-de-microcontroladores.)
++ [Electrónica y programación de microcontroladores.]()
 
 

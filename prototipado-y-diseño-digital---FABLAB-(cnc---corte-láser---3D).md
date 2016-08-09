@@ -31,6 +31,8 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 
 http://www.thingiverse.com/
 
+http://www.instructables.com/id/10-Tips-and-Tricks-for-Laser-Engraving-and-Cutting/?ALLSTEPS
+
 -----
 
 # REFERENTES

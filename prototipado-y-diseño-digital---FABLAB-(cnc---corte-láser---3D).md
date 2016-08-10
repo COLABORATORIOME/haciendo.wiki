@@ -176,6 +176,12 @@ juguete http://www.instructables.com/id/Laser-Cut-Wooden-Toy-Car/
 
 ![](http://cdn.instructables.com/F4F/10UD/HQ4QHD7L/F4F10UDHQ4QHD7L.MEDIUM.jpg)
 
+-----
+
+realidad virtual http://www.instructables.com/id/Laser-cut-your-own-Google-Cardboard-with-Ponoko/
+
+![](http://cdn.instructables.com/F57/YD50/IBTF7PGQ/F57YD50IBTF7PGQ.MEDIUM.jpg)
+
 
 
 

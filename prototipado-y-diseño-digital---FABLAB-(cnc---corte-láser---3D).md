@@ -182,6 +182,12 @@ realidad virtual http://www.instructables.com/id/Laser-cut-your-own-Google-Cardb
 
 ![](http://cdn.instructables.com/F57/YD50/IBTF7PGQ/F57YD50IBTF7PGQ.MEDIUM.jpg)
 
+**electrónica**
+
+http://www.instructables.com/id/Printed-Circuit-Boards-PCB-using-the-Laser-Cutte/
+
+![](http://cdn.instructables.com/F3W/Y8RU/FYTD4Y9B/F3WY8RUFYTD4Y9B.MEDIUM.jpg)
+
 
 
 

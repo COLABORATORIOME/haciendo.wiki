@@ -13,7 +13,7 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 
 ### corte láser y cnc
 
-Se trata de una profundización tanto en las técnicas como en el manejo de materiales, parámetros de corte y modelaje en CNC y corte láser. Esto a través de un proceso que va desde el diseño (usando inkscape) hasta el ensamblaje de piezas y montaje.  
+Se trata de una profundización tanto en las técnicas como en el manejo de materiales, parámetros de corte y modelaje en CNC y corte láser. Esto a través de un proceso que va desde el diseño (usando inkscape) hasta el ensamblaje de piezas y montaje.   
 
 - control de la máquina de Corte y proyección del material (2h)
 - diseño en inkscape (2h)

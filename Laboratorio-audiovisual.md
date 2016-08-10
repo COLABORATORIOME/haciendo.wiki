@@ -5,3 +5,7 @@ Usando telefonia móvil se hace un ejercicio colectivo de pre-produccion, produc
 Festival celular en Bogotá http://www.smartfilms.com.co/index2.php#prettyPhoto[iframes]/0/ 
 
 http://www.smartfilms.com.co/index2.php#prettyPhoto[iframes]/0/
+
+**apps paara la producción audiovisual**
+
+http://www.smartfilms.com.co/index2.php#prettyPhoto[iframes]/0/

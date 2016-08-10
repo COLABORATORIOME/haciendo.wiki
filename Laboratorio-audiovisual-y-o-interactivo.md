@@ -14,4 +14,6 @@ edición de video
 
 http://www.stuff.tv/features/10-best-video-editing-apps-mobile
 
-http://petapixel.com/2015/10/03/6-great-free-video-editing-applications-iphone-ipad/
+apple http://petapixel.com/2015/10/03/6-great-free-video-editing-applications-iphone-ipad/
+
+android http://petapixel.com/2015/10/03/6-great-free-video-editing-applications-iphone-ipad/

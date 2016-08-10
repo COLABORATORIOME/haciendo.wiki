@@ -9,3 +9,7 @@ http://www.smartfilms.com.co/index2.php#prettyPhoto[iframes]/0/
 **apps paara la producción audiovisual**
 
 http://www.smartfilms.com.co/index2.php#prettyPhoto[iframes]/0/
+
+edición de video 
+
+http://www.stuff.tv/features/10-best-video-editing-apps-mobile

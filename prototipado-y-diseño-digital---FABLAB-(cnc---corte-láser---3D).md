@@ -13,6 +13,8 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 
 ### corte láser y cnc
 
+Se trata de una profundización tanto en las técnicas como en el manejo de materiales, parámetros de corte y modelaje en CNC y corte láser. Esto a través de un proceso que va desde el diseño (usando inkscape) hasta el ensamblaje de piezas y montaje.  
+
 - control de la máquina de Corte y proyección del material (2h)
 - diseño en inkscape (2h)
 - Modelos y mejoras al diseño (2h)
@@ -20,6 +22,8 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 - práctica (2h)
 
 ### Diseño y prototipado 3D
+
+Se trata de una profundización tanto en las técnicas como en el manejo de materiales, impresión y modelaje en 3D. Esto a través de un proceso que va desde el diseño (usando scketch up) hasta el ensamblaje de piezas y montaje.  
 
 - Manejo de la makerbot, tipos de material, software (2h)
 - Modelado en scketch up (2h)

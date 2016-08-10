@@ -43,6 +43,38 @@ http://www.wired.com/2013/02/10-laser-cutter-projects/
 
 # REFERENTES
 
+herramientas roll -- http://www.instructables.com/id/Laser-Cut-Leather-Tool-Roll/
+
+ ![](http://cdn.instructables.com/FWK/35J8/HV3R87LA/FWK35J8HV3R87LA.MEDIUM.jpg)
+
+-----
+
+botones laser http://www.instructables.com/id/Laser-cut-Wooden-Buttons/
+![](http://cdn.instructables.com/FCN/ZGRX/I2D6MA0N/FCNZGRXI2D6MA0N.MEDIUM.jpg)
+
+-----
+
+multi-caja http://www.instructables.com/id/Laser-Cut-Sewing-Box/
+
+![](http://cdn.instructables.com/FJM/NJJ7/ILJWM2YH/FJMNJJ7ILJWM2YH.MEDIUM.jpg)
+
+----- 
+
+Corte laser y cuero http://www.instructables.com/id/Metatrons-Cube-Laser-Cut-Leather-Top/
+
+![](http://cdn.instructables.com/F2D/IEXD/ID5S8MA2/F2DIEXDID5S8MA2.MEDIUM.jpg)
+
+-----
+
+laser stencil http://www.instructables.com/id/Laser-cut-stencil-bandana/
+
+![](http://cdn.instructables.com/FDW/DCG1/HYJ0VD6O/FDWDCG1HYJ0VD6O.MEDIUM.jpg)
+
+-----
+caja para corte laser con software on-line http://www.instructables.com/id/Laser-Cut-a-Notched-Box-with-BoxMaker/ 
+
+![](http://cdn.instructables.com/FMT/WJB9/ICICVE5M/FMTWJB9ICICVE5M.MEDIUM.jpg)
+
 -----
 
 Butaco cnc/corte laser/carpinteria. http://www.thingiverse.com/thing:120229
@@ -123,6 +155,30 @@ https://www.thingiverse.com/thing:1279971
 casa de pájaro https://www.epiloglaser.com/resources/sample-club/birdhouse-laser-cutting.htm
 
 ![](https://www.epiloglaser.com/assets/img/resources/sc/birdhouse_07.jpg)
+
+----- 
+
+laptop stand http://www.instructables.com/id/Laser-Cut-Laptop-Stand/
+
+![](http://cdn.instructables.com/FL7/3G21/IPIK9G9G/FL73G21IPIK9G9G.MEDIUM.jpg)
+
+-----
+
+
+** mecánica - robótica **
+
+http://www.instructables.com/id/Laser-Cut-Display-Gears/
+![](http://cdn.instructables.com/FHG/NJ8R/HSXOCAP2/FHGNJ8RHSXOCAP2.MEDIUM.gif)
+
+-----
+
+juguete http://www.instructables.com/id/Laser-Cut-Wooden-Toy-Car/
+
+![](http://cdn.instructables.com/F4F/10UD/HQ4QHD7L/F4F10UDHQ4QHD7L.MEDIUM.jpg)
+
+
+
+
 
 
 

@@ -1,3 +1,5 @@
 ### Cine celular 
 
 Usando telefonia móvil se hace un ejercicio colectivo de pre-produccion, producción y post-producción. 
+
+Festival celular en Bogotá http://www.smartfilms.com.co/index2.php#prettyPhoto[iframes]/0/ 

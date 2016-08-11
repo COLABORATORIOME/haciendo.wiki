@@ -27,11 +27,11 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 * diseño y preparación de piezas de ensamble y corte
 
-![](https://archive.org/download/precolaboratorio1/IMG_5493.jpg)
-
  ![](https://archive.org/download/precolaboratorio1/IMG_5384.jpg)  
 
 * corte (uso de máquinas de mano, escuadras, prensa)
+
+![](https://archive.org/download/precolaboratorio1/IMG_5493.jpg)
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5387.jpg)
 

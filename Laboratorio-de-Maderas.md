@@ -19,11 +19,15 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 - acabados (2h) 
 - tiempo extra de taller (3h)
 
-## paso a paso
+## actividades del laboratorio
 
-1. estibas. separación 
+1. estibas. separación y recuperación de material reciclado 
 
-![](https://archive.org/download/precolaboratorio1/IMG_5380.jpg) 
+![](https://archive.org/download/precolaboratorio1/IMG_5381.jpg) 
+
+2. diseño y preparación de piezas de ensamble y corte
+
+   
 
 # GUIAS
 

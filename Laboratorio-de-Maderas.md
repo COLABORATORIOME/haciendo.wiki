@@ -19,6 +19,12 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 - acabados (2h) 
 - tiempo extra de taller (3h)
 
+## paso a paso
+
+1. estibas. separación 
+
+![](https://archive.org/download/precolaboratorio1/IMG_5380.jpg) 
+
 # GUIAS
 
 http://ecoinventos.com/planos-construir-muebles-madera/

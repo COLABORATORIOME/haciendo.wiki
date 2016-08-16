@@ -35,6 +35,12 @@ hidropónicos http://www.instructables.com/id/Clip-on-Hydroponic-Wall-Garden/
 
 -----
 
+Aquapónico apartamento http://www.instructables.com/id/Easy-and-Cheap-IKEA-Indoor-Aquaponics-System/
+
+![](https://cdn.instructables.com/FKR/NSAS/H7ANSOOP/FKRNSASH7ANSOOP.MEDIUM.jpg)
+
+-----
+
 vertical
 
 http://www.instructables.com/id/Shoe-pocket-garden-Green-wall/

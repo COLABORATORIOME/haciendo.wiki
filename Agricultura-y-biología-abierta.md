@@ -151,7 +151,17 @@ sistema de riego eléctrico
 
 -----
 
-## hydroponico DIY http://www.instructables.com/id/Recycled-Bottle-Self-Watering-Hydroponics/
+sistema DIY con botellas -- http://www.instructables.com/id/Build-a-Simple-Auto-watering-System-from-Recycled-/
+
+![](http://cdn.instructables.com/F9P/KVZZ/GAPURZAT/F9PKVZZGAPURZAT.MEDIUM.jpg)
+
+-----
+
+## hydroponico 
+
+DIY http://www.instructables.com/id/Recycled-Bottle-Self-Watering-Hydroponics/
 
 ![](http://cdn.instructables.com/FZW/U30E/I3VHKUQ7/FZWU30EI3VHKUQ7.MEDIUM.jpg)
+
+
 

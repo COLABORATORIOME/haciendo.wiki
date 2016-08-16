@@ -2,38 +2,38 @@
 
 ## Inducción a maderas (inducción al taller 3h)
 
-Este espacio está enfocado en introducir de una forma teórico-práctica al manejo de máquinas (caladora de mano, caladora de banco, sierra de mano, taladro) y herramientas (martillo, serrucho, flexometro, etc) que se usan habitualmente trabajando con maderas. Al final los participantes podrán colaborar con la construcción de mobiliario o "cosas" del colaboratorio practicando y familiarizándose con las máquinas y herramientas. 
+Este espacio está enfocado en introducir de una forma teórico-práctica al manejo de máquinas (caladora de mano, caladora de banco, sierra de mano, taladro) y herramientas (martillo, serrucho, flexometro, etc) que se usan habitualmente trabajando con maderas, como también las recomendaciones de seguridad. Al final los participantes podrán colaborar con la construcción de mobiliario o "cosas" del colaboratorio practicando y familiarizándose con las máquinas y herramientas. 
 
 - seguridad básica 
 - introducción a las herramientas del taller (30m) 
 - introducción a las máquinas (30m) 
 - experiencia práctica con objetos en elaboración (1:30m)
 
-Tutorial http://www.instructables.com/class/Woodworking-Class/
+Tutorial http://www.instructables.com/lesson/Welcome-to-Woodworking-1/
 
 ## Laboratorio de maderas (11h)
 
-Se constituye como un espacio de formación grupal donde se construirá de cero un objeto sencillo (silla, butaca, mesa, juguete, entre otros), usando en su mayoría material reciclado (estibas). Cada sesión 
-  
-Tanto los roles de elaboración como la cantidad de objetos a producir serán consensuadas entre el grupo, incentivando a la creación y trabajo colectivo.   
+Se constituye como un espacio de formación grupal donde se construirá de cero un objeto sencillo (silla, butaca, mesa, juguete, entre otros), usando en su mayoría material reciclado (estibas) y de bajo coste.  Cada sesión se plantea como una oportunidad de incrementar los conocimientos sobre la construcción y desarrollo de objetos de madera, aplicando una pedagogía colectiva (el que más sabe le enseña al otro) creando una cadena de auto-didactas-colaborativas que permite avanzar y profundizar conocimientos por parte de todos los miembros del grupo sin importar su edad o pre-conocimientos.   
 
+## Temas general
+  
 - Diseño de un objeto (2h)
 - Desmontaje, proyección y corte del material (2h)
 - ensamblaje de piezas (2h)
 - acabados (2h) 
 - tiempo extra de taller (3h)
 
-## actividades del laboratorio
+## Actividades del laboratorio
 
-* estibas. separación y recuperación de material reciclado 
+* Estibas. separación y recuperación de material reciclado. 
 
 ![](https://ia601509.us.archive.org/26/items/precolaboratorio1/IMG_5381.jpg) 
 
-* diseño y preparación de piezas de ensamble y corte
+* Diseño y preparación de piezas de ensamble y corte.
 
  ![](https://archive.org/download/precolaboratorio1/IMG_5384.jpg)  
 
-* corte (uso de máquinas de mano, escuadras, prensa)
+* Corte (uso de máquinas de mano, escuadras, prensas)
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5493.jpg)
 
@@ -54,9 +54,6 @@ Tanto los roles de elaboración como la cantidad de objetos a producir serán co
 * lijadora y terminados (pre pintura)
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5511.jpg)
-
-
-
 
 # GUIAS
 

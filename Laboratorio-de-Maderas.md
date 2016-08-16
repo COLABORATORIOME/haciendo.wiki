@@ -2,7 +2,7 @@
 
 ## Inducción a maderas (inducción al taller 3h)
 
-Este espacio está enfocado en introducir de una forma teórico-práctica al manejo de máquinas (caladora de mano, caladora de banco, sierra de mano, taladro) y herramientas (martillo, serrucho, flexometro, etc) que se usan habitualmente trabajando con maderas. Al final los participantes podrán colaborar con la construcción de mobiliario o "cosas" del colaboratorio practicando y familiarizándose con las máquinas. 
+Este espacio está enfocado en introducir de una forma teórico-práctica al manejo de máquinas (caladora de mano, caladora de banco, sierra de mano, taladro) y herramientas (martillo, serrucho, flexometro, etc) que se usan habitualmente trabajando con maderas. Al final los participantes podrán colaborar con la construcción de mobiliario o "cosas" del colaboratorio practicando y familiarizándose con las máquinas y herramientas. 
 
 - seguridad básica 
 - introducción a las herramientas del taller (30m) 
@@ -11,7 +11,9 @@ Este espacio está enfocado en introducir de una forma teórico-práctica al man
 
 ## Laboratorio de maderas (11h)
 
-Se constituye como un espacio de formación grupal donde se construirá de cero un objeto sencillo (silla, butaca, mesa, entre otros), usando en su mayoría material reciclado (estibas). Tanto los roles de elaboración como la cantidad de objetos a producir serán consensuadas entre el grupo, incentivando a la creación y trabajo colectivo.   
+Se constituye como un espacio de formación grupal donde se construirá de cero un objeto sencillo (silla, butaca, mesa, juguete, entre otros), usando en su mayoría material reciclado (estibas). Cada sesión 
+  
+Tanto los roles de elaboración como la cantidad de objetos a producir serán consensuadas entre el grupo, incentivando a la creación y trabajo colectivo.   
 
 - Diseño de un objeto (2h)
 - Desmontaje, proyección y corte del material (2h)
@@ -23,7 +25,7 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 * estibas. separación y recuperación de material reciclado 
 
-![](https://archive.org/download/precolaboratorio1/IMG_5381.jpg) 
+![](https://ia601509.us.archive.org/26/items/precolaboratorio1/IMG_5381.jpg) 
 
 * diseño y preparación de piezas de ensamble y corte
 

@@ -148,3 +148,10 @@ filtro de agua http://www.instructables.com/id/Water-Filter-2/
 sistema de riego eléctrico
 
 ![](http://cdn.instructables.com/F8T/7BO2/IFOB8P46/F8T7BO2IFOB8P46.MEDIUM.jpg)
+
+-----
+
+## hydroponico DIY http://www.instructables.com/id/Recycled-Bottle-Self-Watering-Hydroponics/
+
+![](http://cdn.instructables.com/FZW/U30E/I3VHKUQ7/FZWU30EI3VHKUQ7.MEDIUM.jpg)
+

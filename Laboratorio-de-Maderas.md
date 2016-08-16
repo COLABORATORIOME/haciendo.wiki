@@ -9,6 +9,8 @@ Este espacio está enfocado en introducir de una forma teórico-práctica al man
 - introducción a las máquinas (30m) 
 - experiencia práctica con objetos en elaboración (1:30m)
 
+Tutorial http://www.instructables.com/class/Woodworking-Class/
+
 ## Laboratorio de maderas (11h)
 
 Se constituye como un espacio de formación grupal donde se construirá de cero un objeto sencillo (silla, butaca, mesa, juguete, entre otros), usando en su mayoría material reciclado (estibas). Cada sesión 

@@ -55,13 +55,11 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5511.jpg)
 
-# GUIAS
+# GUIAS Y TUTORIALES
 
 http://ecoinventos.com/planos-construir-muebles-madera/
 tocomadera.org/manuales/
 ![](http://i0.wp.com/ecoinventos.com/wp-content/uploads/2016/06/Mesa-de-estudio.jpg?w=588)
-
-# TUTORIALES
 
 ## Sillas
 

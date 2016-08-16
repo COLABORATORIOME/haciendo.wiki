@@ -157,6 +157,12 @@ sistema DIY con botellas -- http://www.instructables.com/id/Build-a-Simple-Auto-
 
 -----
 
+difuminador de agua http://www.instructables.com/id/Cheap-Water-Sprinkler/
+
+![](http://cdn.instructables.com/F5C/WL4F/G91YD1D6/F5CWL4FG91YD1D6.MEDIUM.jpg)
+
+-----
+
 ## hydroponico 
 
 DIY http://www.instructables.com/id/Recycled-Bottle-Self-Watering-Hydroponics/

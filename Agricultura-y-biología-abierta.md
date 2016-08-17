@@ -1,3 +1,5 @@
+Se construirá un sistema de cultivo casero donde se pueda implementar conceptos y técnicas de cultivos tanto de alimentos como ornamental. Los asistentes diseñarán y construirán el sistema con base en las posibilidades del espacio donde se desea implementar el sistema. También se abordarán temas como compostaje casero, agricultura vertical, tratamiento de plantas sin químicos o tóxicos, tratamiento de agua y suelos.
+
 # REFERENTES
 
 **cama de cultivo**

@@ -15,6 +15,10 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 
 Se trata de una profundización tanto en las técnicas como en el manejo de materiales, parámetros de corte y modelaje en CNC y corte láser. Esto a través de un proceso que va desde el diseño (usando inkscape) hasta el ensamblaje de piezas y montaje.   
 
+Introducción al corte láser desde sus técnicas de ensamble, corte y gravado.  El corte láser permite generar patrones y trabajar con varios materiales con lo cual es fácil experimientar en la creación de objetos, piezas de robótica y mecánica, como también mobiliario. Siendo así se da a conocer los usos y componentes de la máquina, tipo de material que se puede y no usar, tipos de formatos y software para hacer tus cortes en la máquina.
+
+Introducción al corte CNC desde sus técnicas de ensamble, corte y gravado. Al ser una técnica parecida al corte láser se hace enfásis además en la posibilidad de escalar los proyectos por el espectro más amplio de materiales (metales, maderas, plásticos), tamaños y técnicas. Se introduce a conceptos y ejercicios para exportar archivos para el uso de la máquina y su configuración.
+
 - control de la máquina de Corte y proyección del material (2h)
 - diseño en inkscape (2h)
 - Modelos y mejoras al diseño (2h)

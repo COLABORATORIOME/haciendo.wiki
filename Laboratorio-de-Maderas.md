@@ -55,6 +55,10 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5511.jpg)
 
+* pinturas 
+
+https://quimicasthai.wordpress.com/2010/04/21/%C2%BFbarniz-pintura-esmalte-laca/
+
 # GUIAS Y TUTORIALES
 
 http://ecoinventos.com/planos-construir-muebles-madera/

@@ -45,8 +45,6 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5494.jpg)
 
-![](https://archive.org/download/precolaboratorio1/IMG_5505.jpg)
-
 ![](https://archive.org/download/precolaboratorio1/IMG_5502.jpg)
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5510.jpg)

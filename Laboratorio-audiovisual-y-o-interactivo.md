@@ -4,7 +4,7 @@
 
 A través de una técnica de animación (Stop motion) se hará una introducción al lenguaje audiovisual a través de la animación cuadro a cuadro, donde se tiene que tener en cuenta parámetros mismos de la fotografía como el manejo de luces y tonalidades, los enfoques y planos de camara. Como también los roles en una producción cinematográfica. 
 
-### Cine celular (12h) 
+## Cine celular (12h) 
 
 Se realizarán actividades que permitan el uso y la experimentación a través de la realiización de cine por celular. introducción a técnicas cinematográficas. Guíon audiovisual, storypboard,  pre-producción, producción, post-producción audiovisual. Ejercicio práctico colectivo.  
 

@@ -9,7 +9,16 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 - introducción al software  (1h) 
 - ejemplos(30m)
 
-## FABLAB - prototipado digital (10h)
+## FABLAB - prototipado digital (10h c/u)
+
+### Diseño y prototipado 3D
+
+Se trata de una profundización tanto en las técnicas como en el manejo de materiales, impresión y modelaje en 3D. Esto a través de un proceso que va desde el diseño (usando scketch up) hasta el ensamblaje de piezas y montaje. Introducción a conceptos básicos de la impresión 3d tanto a nivel de programas y entornos de desarrollo  (software) como del funcionamiento de la impresora, parámetros de impresión, conectividad, usos y cuidados. Se hará una breve introducción a programas de modelado 3d, impresión de objetos, materiales y formatos.  
+
+- Manejo de la makerbot, tipos de material, software (2h)
+- Modelado en scketch up (2h)
+- Modelos y mejoras al diseño (2h)
+- impresión piezas (4h)
 
 ### corte láser y cnc
 
@@ -24,15 +33,6 @@ Introducción al corte CNC desde sus técnicas de ensamble, corte y gravado. Al 
 - Modelos y mejoras al diseño (2h)
 - corte y ensamblaje (2h) 
 - práctica (2h)
-
-### Diseño y prototipado 3D
-
-Se trata de una profundización tanto en las técnicas como en el manejo de materiales, impresión y modelaje en 3D. Esto a través de un proceso que va desde el diseño (usando scketch up) hasta el ensamblaje de piezas y montaje. Introducción a conceptos básicos de la impresión 3d tanto a nivel de programas y entornos de desarrollo  (software) como del funcionamiento de la impresora, parámetros de impresión, conectividad, usos y cuidados. Se hará una breve introducción a programas de modelado 3d, impresión de objetos, materiales y formatos.  
-
-- Manejo de la makerbot, tipos de material, software (2h)
-- Modelado en scketch up (2h)
-- Modelos y mejoras al diseño (2h)
-- impresión piezas (4h)
 
 -----
 

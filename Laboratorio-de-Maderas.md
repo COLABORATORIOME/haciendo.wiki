@@ -16,7 +16,7 @@ Este espacio está enfocado en introducir de una forma teórico-práctica al man
 
 Se constituye como un espacio de formación grupal donde se construirá de cero un objeto sencillo (silla, butaca, mesa, juguete, entre otros), usando en su mayoría material reciclado (estibas) y de bajo coste.  Cada sesión se plantea como una oportunidad de incrementar los conocimientos sobre la construcción y desarrollo de objetos de madera, aplicando una pedagogía colectiva (el que más sabe le enseña al otro) creando una cadena de auto-didactas-colaborativas que permite avanzar y profundizar conocimientos por parte de todos los miembros del grupo sin importar su edad o pre-conocimientos.   
 
-## Temas general
+### Contenido y desarrollo
   
 - Diseño de un objeto (2h)
 - Desmontaje, proyección y corte del material (2h)
@@ -24,7 +24,7 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 - acabados (2h) 
 - tiempo extra de taller (3h)
 
-## Actividades del laboratorio
+### Actividades del laboratorio
 
 * Estibas. separación y recuperación de material reciclado. 
 

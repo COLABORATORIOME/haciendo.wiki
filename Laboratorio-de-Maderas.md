@@ -28,7 +28,7 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
  
 - tiempo extra de taller (3h). Tiempo extra en el taller en caso de ser necesario. 
 
-### Actividades del laboratorio
+### Actividades del laboratorio (testing)
 
 * Estibas. separación y recuperación de material reciclado. 
 
@@ -38,7 +38,7 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
  ![](https://archive.org/download/precolaboratorio1/IMG_5384.jpg)  
 
-* Corte (uso de máquinas de mano, escuadras, prensas)
+* Corte (uso de máquinas de mano, escuadras, prensas).
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5493.jpg)
 
@@ -46,7 +46,7 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5497.jpg)
 
-* ensamble con tornillos y pegado
+* Ensamble con tornillos y pegado
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5494.jpg)
 
@@ -54,13 +54,15 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5510.jpg)
 
-* lijadora y terminados (pre pintura)
+* Lijadora y terminados (pre-pintura)
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5511.jpg)
 
-* pinturas 
+* Ensamble de piezas complementarias (visagras, llantas, etc)
 
-https://quimicasthai.wordpress.com/2010/04/21/%C2%BFbarniz-pintura-esmalte-laca/
+* pintura y finalización.  
+
+ver. https://quimicasthai.wordpress.com/2010/04/21/%C2%BFbarniz-pintura-esmalte-laca/
 
 # GUIAS Y TUTORIALES
 

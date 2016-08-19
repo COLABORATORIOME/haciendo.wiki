@@ -18,8 +18,10 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 ### Contenido y desarrollo
   
-- Diseño de un objeto (2h)
-- Desmontaje, proyección y corte del material (2h)
+- Diseño de un objeto (2h). Se hace una comprensión sobre tipos, usos y optimización de materiales, se ilustran formas de diseñar y planear un objeto de madera teniendo en cuenta las formas de ensamble y montaje de las piezas.  
+
+- Desmontaje, proyección y corte del material (2h). Bajo planos y teniendo claro el tipo de material y proporciones a usar  se desensambla (en el caso de las estibas), corta y prepara, teniendo en cuenta el uso apropiado del espacio, máquinas y herramientas para estos propósito.
+
 - ensamblaje de piezas (2h)
 - acabados (2h) 
 - tiempo extra de taller (3h)

@@ -4,6 +4,8 @@
 
 Este espacio está enfocado en introducir de una forma teórico-práctica al manejo de máquinas (caladora de mano, caladora de banco, sierra de mano, taladro) y herramientas (martillo, serrucho, flexometro, etc) que se usan habitualmente trabajando con maderas, como también las recomendaciones de seguridad. Al final los participantes podrán colaborar con la construcción de mobiliario o "cosas" del colaboratorio practicando y familiarizándose con las máquinas y herramientas. 
 
+### Contenido y desarrollo
+
 - Seguridad básica (30m). Se explica el uso del espacio, las máquinas y las herramientas teniendo en cuenta las formas correctas e incorrectas de usarlas, seguridad de las máquinas y la forma de reaccionar frente a posibles complicaciones o situaciones de emergencia.
   
 - Introducción a las herramientas del taller (30m). Se explica el funcionamiento de las máquinas y herramientas más usadas y recurrentes. ver. http://www.instructables.com/lesson/Welcome-to-Woodworking-1/   

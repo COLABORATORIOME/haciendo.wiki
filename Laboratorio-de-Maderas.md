@@ -22,9 +22,11 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 - Desmontaje, proyección y corte del material (2h). Bajo planos y teniendo claro el tipo de material y proporciones a usar  se desensambla (en el caso de las estibas), corta y prepara, teniendo en cuenta el uso apropiado del espacio, máquinas y herramientas para estos propósito.
 
-- ensamblaje de piezas (2h)
-- acabados (2h) 
-- tiempo extra de taller (3h)
+- ensamblaje de piezas (2h). Usando diferentes técnicas de ensamble (tornillos, puntillas, empates) se procederá a construir el objeto. 
+ 
+- acabados (2h). Durante esta sesión se finalizará el objeto más que todo en detalles que tienen que ver con pintura, mejoramiento y customización.
+ 
+- tiempo extra de taller (3h). Tiempo extra en el taller en caso de ser necesario. 
 
 ### Actividades del laboratorio
 

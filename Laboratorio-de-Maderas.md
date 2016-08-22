@@ -6,11 +6,11 @@ Este espacio está enfocado en introducir de una forma teórico-práctica al man
 
 ### Contenido y desarrollo
 
-- Seguridad básica (30m). Se explica el uso del espacio, las máquinas y las herramientas teniendo en cuenta las formas correctas e incorrectas de usarlas, seguridad de las máquinas y la forma de reaccionar frente a posibles complicaciones o situaciones de emergencia.
+- **Seguridad básica** (30m). Se explica el uso del espacio, las máquinas y las herramientas teniendo en cuenta las formas correctas e incorrectas de usarlas, seguridad de las máquinas y la forma de reaccionar frente a posibles complicaciones o situaciones de emergencia.
   
-- Introducción a las herramientas del taller (30m). Se explica el funcionamiento de las máquinas y herramientas más usadas y recurrentes. ver. http://www.instructables.com/lesson/Welcome-to-Woodworking-1/   
+- **Introducción a las herramientas del taller** (30m). Se explica el funcionamiento de las máquinas y herramientas más usadas y recurrentes. ver. http://www.instructables.com/lesson/Welcome-to-Woodworking-1/   
 
-- experiencia práctica con objetos en elaboración (1:30m). Con base en la instrucción anterior las personas podrán manipular cada una de las herramientas (con supervisión y sugerencias del mediador) comprendiendo más de cerca su funcionamiento con tareas que involucran más que todo corte y ensamble a través de objetos de construcción en proceso presentes en el espacio de taller. Solo podrán acceder a las máquinas las personas que cumplan con el vestuario apropiado. 
+- **Experiencia práctica con objetos en elaboración** (1:30m). Con base en la instrucción anterior las personas podrán manipular cada una de las herramientas (con supervisión y sugerencias del mediador) comprendiendo más de cerca su funcionamiento con tareas que involucran más que todo corte y ensamble a través de objetos de construcción en proceso presentes en el espacio de taller. Solo podrán acceder a las máquinas las personas que cumplan con el vestuario apropiado. 
 
 ## Laboratorio de maderas (11h)
 
@@ -30,15 +30,15 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 ### Actividades del laboratorio (testing)
 
-* Estibas. separación y recuperación de material reciclado. 
+* **Estibas. separación y recuperación de material reciclado.** 
 
 ![](https://ia601509.us.archive.org/26/items/precolaboratorio1/IMG_5381.jpg) 
 
-* Diseño y preparación de piezas de ensamble y corte.
+* **Diseño y preparación de piezas de ensamble y corte.** 
 
  ![](https://archive.org/download/precolaboratorio1/IMG_5384.jpg)  
 
-* Corte (uso de máquinas de mano, escuadras, prensas).
+* **Corte (uso de máquinas y herramientas de mano, escuadras, prensas).**
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5493.jpg)
 
@@ -46,7 +46,7 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5497.jpg)
 
-* Ensamble con tornillos y pegado
+* **Ensamble con tornillos y pegado**
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5494.jpg)
 
@@ -54,13 +54,13 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5510.jpg)
 
-* Lijadora y terminados (pre-pintura)
+* **Lijadora y terminados (pre-pintura)**
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5511.jpg)
 
 * Ensamble de piezas complementarias (visagras, llantas, etc)
 
-* pintura y finalización.  
+* **pintura y finalización.**  
 
 ver. https://quimicasthai.wordpress.com/2010/04/21/%C2%BFbarniz-pintura-esmalte-laca/
 

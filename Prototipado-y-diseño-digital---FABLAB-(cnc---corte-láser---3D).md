@@ -4,15 +4,17 @@
 
 Se acercará a los participantes a conceptos y procedimientos de creación y prototipado en un FABLAB, haciendo un recorrido por las máquinas, procedimientos y partes como también por el software usado para este fin. Se muestran ejemplos de calidades de impresión y corte como objetos terminados, en proceso y funcionales.  
 
-- seguridad básica (30) Se explica el uso del espacio, las máquinas y las herramientas teniendo en cuenta las formas correctas e incorrectas de usarlas, seguridad de las máquinas y la forma de reaccionar frente a posibles complicaciones o situaciones de emergencia.
+- **Seguridad básica (30)** Se explica el uso del espacio, las máquinas y las herramientas teniendo en cuenta las formas correctas e incorrectas de usarlas, seguridad de las máquinas y la forma de reaccionar frente a posibles complicaciones o situaciones de emergencia.
 
-- introducción a las máquinas del fablab (1:30h) Se explica en detalle el funcionamiento (hardware, software) de cada una de las máquinas: 
+- **introducción a las máquinas del fablab (1:30h)** Se explica en detalle el funcionamiento (hardware, software) de cada una de las máquinas: 
 
-1. Impresión 3d (30m). Intro a Makerbot software y parámetros de impresión. Thinkeverse network. Partes de la impresora y cuidados. Ejemplos de calidades y tipos de impresión.  
+**1. Impresión 3d (30m). **Intro a Makerbot software y parámetros de impresión. Thinkeverse network. Partes de la impresora y cuidados. Ejemplos de calidades y tipos de impresión.  
 
-2. Corte Laser (30m). Intro al Software de corte y parámetros de corte y grabado. Partes de la cortadora láser y cuidados. Ejemplos de calidades, materiales y tipos de corte y grabado.
+**2. Corte Laser (30m).** Intro al Software de corte y parámetros de corte y grabado. Partes de la cortadora láser y cuidados. Ejemplos de calidades, materiales y tipos de corte y grabado.
 
-3. CNC (30m). Intro al Software de fresado y parámetros de corte y fresado. Partes de la CNC y cuidados. Ejemplos de calidades, materiales y tipos de corte y fresado.  
+**3. CNC (30m).** Intro al Software de fresado y parámetros de corte y fresado. Partes de la CNC y cuidados. Ejemplos de calidades, materiales y tipos de corte y fresado. 
+
+**- Preguntas e inquietudes (30m).** Se usa alguna de las máquinas con el prototipado de una pieza de menos de 30 minutos, mientras se responde preguntas e inquietudes. 
 
 ## FABLAB - prototipado digital (10h c/u)
 

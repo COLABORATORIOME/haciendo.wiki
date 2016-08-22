@@ -30,15 +30,15 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 ### Actividades del laboratorio (testing)
 
-* **Estibas. separación y recuperación de material reciclado.** 
+* **Estibas. separación y recuperación de material reciclado.** Usando herramientas de mano como el martillo, la lijadora y la caladora de mano se recuperar y preparar material reciclado para ser usado. 
 
 ![](https://ia601509.us.archive.org/26/items/precolaboratorio1/IMG_5381.jpg) 
 
-* **Diseño y preparación de piezas de ensamble y corte.** 
+* **Diseño y preparación de piezas de ensamble y corte.** Se orienta a los participantes en la planificación, diseño y realización de piezas en madera. 
 
  ![](https://archive.org/download/precolaboratorio1/IMG_5384.jpg)  
 
-* **Corte (uso de máquinas y herramientas de mano, escuadras, prensas).**
+* **Corte (uso de máquinas y herramientas de mano, escuadras, prensas).** Con base en los diseños planteados se organiza el material para su corte, ya sea con serrucho, cierra circular o caladora, según el caso. 
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5493.jpg)
 
@@ -46,7 +46,7 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5497.jpg)
 
-* **Ensamble con tornillos y pegado**
+* **Ensamble con tornillos, empalmes y pegado**. Se ensamblan y se pegan las piezas. Ver. http://bricolaje.facilisimo.com/reportajes/carpinteria/tipos-de-ensamble_958184.html
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5494.jpg)
 
@@ -54,15 +54,16 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5510.jpg)
 
-* **Lijadora y terminados (pre-pintura)**
+* **Lijadora y terminados (pre-pintura)**. Se prepara la pieza para pintura, usando sellantes en el caso de ser necesario. Se introduce sobre tipos de pintura, formas de preparación y usos frecuentes. 
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5511.jpg)
 
-* Ensamble de piezas complementarias (visagras, llantas, etc)
+* Ensamble de piezas complementarias (visagras, llantas, etc).
 
 * **pintura y finalización.**  
 
 ver. https://quimicasthai.wordpress.com/2010/04/21/%C2%BFbarniz-pintura-esmalte-laca/
+ver. http://es.wikihow.com/pintar-madera
 
 # GUIAS Y TUTORIALES
 

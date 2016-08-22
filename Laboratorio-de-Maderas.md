@@ -8,7 +8,8 @@ Este espacio está enfocado en introducir de una forma teórico-práctica al man
 
 - **Seguridad básica** (30m). Se explica el uso del espacio, las máquinas y las herramientas teniendo en cuenta las formas correctas e incorrectas de usarlas, seguridad de las máquinas y la forma de reaccionar frente a posibles complicaciones o situaciones de emergencia.
   
-- **Introducción a las herramientas del taller** (30m). Se explica el funcionamiento de las máquinas y herramientas más usadas y recurrentes. ver. http://www.instructables.com/lesson/Welcome-to-Woodworking-1/   
+- **Introducción a las herramientas del taller** (30m). Se explica el funcionamiento de las máquinas y herramientas más usadas y recurrentes. 
+ver. http://www.instructables.com/lesson/Welcome-to-Woodworking-1/   
 
 - **Experiencia práctica con objetos en elaboración** (1:30m). Con base en la instrucción anterior las personas podrán manipular cada una de las herramientas (con supervisión y sugerencias del mediador) comprendiendo más de cerca su funcionamiento con tareas que involucran más que todo corte y ensamble a través de objetos de construcción en proceso presentes en el espacio de taller. Solo podrán acceder a las máquinas las personas que cumplan con el vestuario apropiado. 
 
@@ -46,7 +47,8 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5497.jpg)
 
-* **Ensamble con tornillos, empalmes y pegado**. Se ensamblan y se pegan las piezas. Ver. http://bricolaje.facilisimo.com/reportajes/carpinteria/tipos-de-ensamble_958184.html
+* **Ensamble con tornillos, empalmes y pegado**. Se ensamblan y se pegan las piezas. 
+Ver. http://bricolaje.facilisimo.com/reportajes/carpinteria/tipos-de-ensamble_958184.html
 
 ![](https://archive.org/download/precolaboratorio1/IMG_5494.jpg)
 

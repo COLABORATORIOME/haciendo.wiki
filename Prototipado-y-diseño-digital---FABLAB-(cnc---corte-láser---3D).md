@@ -14,7 +14,7 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 
 **3. CNC (30m).** Intro al Software de fresado y parámetros de corte y fresado. Partes de la CNC y cuidados. Ejemplos de calidades, materiales y tipos de corte y fresado. 
 
-**- Preguntas e inquietudes (30m).** Se usa alguna de las máquinas con el prototipado de una pieza de menos de 30 minutos, mientras se responde preguntas e inquietudes. 
+- **Preguntas e inquietudes (30m).** Se usa alguna de las máquinas con el prototipado de una pieza de menos de 30 minutos, mientras se responde preguntas e inquietudes. 
 
 ## FABLAB - prototipado digital (10h c/u)
 

@@ -2,7 +2,7 @@
 
 ## inducción al FABLAB - prototipado digital (3h)
 
-Se acercará a los participantes a conceptos y procedimientos de creación y prototipado en un FABLAB, haciendo un recorrido por las máquinas, procedimientos y partes como también por el software usado para este fin. Se muestran ejemplos de calidades de impresión y corte como objetos terminados, en proceso y funcionales.  
+Se acercará a los participantes a conceptos y procedimientos de creación y prototipado en un FABLAB, haciendo un recorrido por las máquinas (impresora 3D, cortadora láser, ruteadora CNC, torno CNC) con el fin de reconocer sus procedimientos de trabajo, prendido-apagado, partes de la màquina, etc. También se mostrará el software más usado para este fin y el procedimiento para llegar a imprimir, grabar o cortar. Se muestran ejemplos de calidades de impresión y corte como objetos terminados y en proceso.  
 
 - **Seguridad básica (30)** Se explica el uso del espacio, las máquinas y las herramientas teniendo en cuenta las formas correctas e incorrectas de usarlas, seguridad de las máquinas y la forma de reaccionar frente a posibles complicaciones o situaciones de emergencia.
 

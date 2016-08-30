@@ -14,16 +14,19 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 
 TIPO DE IMPRESORA COLABORATORIO: https://store.makerbot.com/replicator-z18
 
+TIPO DE FILAMENTO: PLA
+
 OTRO TIPO OPEN SOURCE: http://reprap.org/
 
 SOFTWARE: https://www.makerbot.com/desktop
 
-OPEN SOURCE: https://ultimaker.com/en/products/cura-software
+TIPOS DE ARCHIVO: .STL, .OBJ
+
+SOFTWARE OPEN SOURCE: https://ultimaker.com/en/products/cura-software
 
 EJEMPLOS: http://www.thingiverse.com/ 
 
-
-**2. Corte Laser (30m).** Intro al Software de corte y parámetros de corte y grabado. Partes de la cortadora láser y cuidados. Ejemplos de calidades, materiales y tipos de corte y grabado.
+**2. Corte Láser (30m).** Intro al Software de corte y parámetros de corte y grabado. Partes de la cortadora láser y cuidados. Ejemplos de calidades, materiales y tipos de corte y grabado.
 
 **3. CNC (30m).** Intro al Software de fresado y parámetros de corte y fresado. Partes de la CNC y cuidados. Ejemplos de calidades, materiales y tipos de corte y fresado. 
 

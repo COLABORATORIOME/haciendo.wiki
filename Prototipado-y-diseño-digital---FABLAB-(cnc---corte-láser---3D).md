@@ -2,13 +2,19 @@
 
 ## inducción al FABLAB - prototipado digital (3h)
 
-Se acercará a los participantes a conceptos y procedimientos de creación y prototipado en un FABLAB, haciendo un recorrido por las máquinas (impresora 3D, cortadora láser, ruteadora CNC, torno CNC) con el fin de reconocer sus procedimientos de trabajo, prendido-apagado, partes de la màquina, etc. También se mostrará el software más usado para este fin y el procedimiento para llegar a imprimir, grabar o cortar. Se muestran ejemplos de calidades de impresión y corte como objetos terminados y en proceso.  
+Se acercará a los participantes a conceptos y procedimientos de creación y prototipado en un [FABLAB](https://en.wikipedia.org/wiki/Fab_lab), haciendo un recorrido por las máquinas (impresora 3D, cortadora láser, ruteadora CNC, torno CNC) con el fin de reconocer sus procedimientos de trabajo, prendido-apagado, partes de la màquina, etc. También se mostrará el software más usado para este fin y el procedimiento para llegar a imprimir, grabar o cortar. Se muestran ejemplos de calidades de impresión y corte como objetos terminados y en proceso.  
 
 - **Seguridad básica (30)** Se explica el uso del espacio, las máquinas y las herramientas teniendo en cuenta las formas correctas e incorrectas de usarlas, seguridad de las máquinas y la forma de reaccionar frente a posibles complicaciones o situaciones de emergencia.
 
 - **introducción a las máquinas del fablab (1:30h)** Se explica en detalle el funcionamiento (hardware, software) de cada una de las máquinas: 
 
 **1. Impresión 3d (30m).** Intro a Makerbot software y parámetros de impresión. Thinkeverse network. Partes de la impresora y cuidados. Ejemplos de calidades y tipos de impresión.  
+
+TIPO DE IMPRESORA: https://store.makerbot.com/replicator-z18
+sOFTWARE: https://www.makerbot.com/desktop
+https://ultimaker.com/en/products/cura-software
+EJEMPLOS: http://www.thingiverse.com/ 
+
 
 **2. Corte Laser (30m).** Intro al Software de corte y parámetros de corte y grabado. Partes de la cortadora láser y cuidados. Ejemplos de calidades, materiales y tipos de corte y grabado.
 

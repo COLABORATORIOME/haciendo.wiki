@@ -8,7 +8,9 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 
 - **introducción a las máquinas del fablab (1:30h)** Se explica en detalle el funcionamiento (hardware, software) de cada una de las máquinas: 
 
-**1. Impresión 3d (30m).** Intro a Makerbot software y parámetros de impresión. Thinkeverse network. Partes de la impresora y cuidados. Ejemplos de calidades y tipos de impresión.  
+**1. Impresión 3d (30m).** Intro al hardware (tipo de impresora) software y parámetros de impresión. Se muestra un ejemplo bajado de Thinkeverse network y se manipula desde el software haciendo énfasis en las calidades y tipos de impresión. Se explica las partes de la impresora y cuidados. 
+
+**DATOS GENERALES**
 
 TIPO DE IMPRESORA COLABORATORIO: https://store.makerbot.com/replicator-z18
 

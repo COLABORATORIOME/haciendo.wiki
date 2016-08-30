@@ -10,9 +10,13 @@ Se acercará a los participantes a conceptos y procedimientos de creación y pro
 
 **1. Impresión 3d (30m).** Intro a Makerbot software y parámetros de impresión. Thinkeverse network. Partes de la impresora y cuidados. Ejemplos de calidades y tipos de impresión.  
 
-TIPO DE IMPRESORA: https://store.makerbot.com/replicator-z18
+TIPO DE IMPRESORA COLABORATORIO: https://store.makerbot.com/replicator-z18
+
+OTRO TIPO OPEN SOURCE: http://reprap.org/
+
 sOFTWARE: https://www.makerbot.com/desktop
 https://ultimaker.com/en/products/cura-software
+
 EJEMPLOS: http://www.thingiverse.com/ 
 
 

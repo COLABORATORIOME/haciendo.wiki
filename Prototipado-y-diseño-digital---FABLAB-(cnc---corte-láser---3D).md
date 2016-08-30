@@ -14,8 +14,9 @@ TIPO DE IMPRESORA COLABORATORIO: https://store.makerbot.com/replicator-z18
 
 OTRO TIPO OPEN SOURCE: http://reprap.org/
 
-sOFTWARE: https://www.makerbot.com/desktop
-https://ultimaker.com/en/products/cura-software
+SOFTWARE: https://www.makerbot.com/desktop
+
+OPEN SOURCE: https://ultimaker.com/en/products/cura-software
 
 EJEMPLOS: http://www.thingiverse.com/ 
 

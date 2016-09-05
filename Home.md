@@ -22,10 +22,7 @@
 
 + [Laboratorio de maderas](https://github.com/COLABORATORIOME/haciendo/wiki/Laboratorio-de-Maderas)
 + [Carpinteria y diseño de mobiliario digital (cnc-corte láser-3D)]() 
-+ [Robótica y computación física](). 
-+ [Agricultura y biología abierta (biolab)]()
-+ Neoalquimia (biolab)
-+ [Biolab]()
++ [Robótica y computación física]().
 + Diseño textil y electro-téxtiles (wearable).
 + Lenguaje audiovisual, video-fotografía, internet.
 + Técnicas gráficas. Narrativas, fanzinoteca. 
@@ -35,8 +32,9 @@
 **Investigación**
 
 + [Biolab]()
-  - Agricultura urbana
+  - [Agricultura y biología abierta (biolab)]()
   - Neoalquimia
++ Laboratorio Audiovisual experimental
   - Laboratorios
 
 

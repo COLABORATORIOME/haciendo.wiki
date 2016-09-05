@@ -18,7 +18,7 @@
 + Incentivar la mezcla de técnicas y desarrollo de proyectos multidisciplinares
 
 
-**Temario**
+**Actividades**
 
 + [Laboratorio de maderas](https://github.com/COLABORATORIOME/haciendo/wiki/Laboratorio-de-Maderas)
 + [Carpinteria y diseño de mobiliario digital (cnc-corte láser-3D)]() 
@@ -31,5 +31,12 @@
 + Técnicas gráficas. Narrativas, fanzinoteca. 
 + Programación, visualización y videojuegos.
 + [Electrónica y programación de microcontroladores.]()
+
+**Investigación**
+
++ [Biolab]()
+  - Agricultura urbana
+  - Neoalquimia
+  - Laboratorios
 
 

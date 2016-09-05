@@ -32,9 +32,8 @@
 **Investigación**
 
 + [Biolab](https://github.com/COLABORATORIOME/haciendo/wiki/Biolab)
-  - [Agricultura y biología abierta (biolab)]()
+  - [Agricultura Abierta](https://github.com/COLABORATORIOME/haciendo/wiki/Agricultura-y-biolog%C3%ADa-abierta)
   - Neoalquimia
 + Laboratorio Audiovisual experimental
-  - Laboratorios
 
 

@@ -1,6 +1,6 @@
 # EL COLABORATORIO
 
-![](https://www.medellin.gov.co/irj/go/km/docs/pccdesign/SubportaldelCiudadano_2/PlandeDesarrollo_0_5/Noticias/Shared%20Content/Im%C3%A1genes/2015/colaboratorio.jpg)
+![](http://www.parqueexplora.org/m21_gallery/47522.jpg)
 
 
 **Haciendo el colaboratorio** PRIMER TRIMESTRE DE CONTENIDOS

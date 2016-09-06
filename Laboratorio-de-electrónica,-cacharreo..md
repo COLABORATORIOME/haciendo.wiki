@@ -1,1 +1,5 @@
-Forrest mims http://lorenamal.com/uploads/Talleres/2014_Afeccion_Sonora_CCD/_pdfs/_profundizacion_electronica/The%20Forrest%20Mims%20Engineers%20Notebook.pdf 
+# Electrónica (3h)
+
+Climbing and Walking Robots http://www.intechopen.com/books/climbing-and-walking-robots/a-survey-of-technologies-and-applications-for-climbing-robots-locomotion-and-adhesion
+
+NSDUX Ham Radio http://www.n5dux.com/ham/files/pdf/index.php

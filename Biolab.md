@@ -7,6 +7,8 @@ Se busca apoyar el movimiento de ciencia ciudadana como una forma de divulgar y 
 
 
 
+
+
 Gaudilabs http://www.gaudi.ch/GaudiLabs/
 Open source hardware http://openhardware.science/gosh-manifesto/
 

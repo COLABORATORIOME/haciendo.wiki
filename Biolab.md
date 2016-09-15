@@ -7,6 +7,10 @@ Como parte del Colaboratorio se plantea un laboratorio de biología abierto (Bio
 
 De esta forma se busca apoyar el movimiento de ciencia ciudadana como una forma de divulgar y generar espacios de experimentación, reflexión y divulgación científica desde la vida cotidiana ya sea rural o urbana. También es la oportunidad de formar parte y crear una red de distribución abierta de conocimientos en biología y microbiología a través del uso de máquinas, herramientas y procedimientos de bajo coste y replicables al contrario de los espacios de ciencia convencionales con patentes y equipamiento de alto presupuesto. 
 
+# Experiencias de laboratorio
+
+
+
 
 Gaudilabs http://www.gaudi.ch/GaudiLabs/
 Open source hardware http://openhardware.science/gosh-manifesto/

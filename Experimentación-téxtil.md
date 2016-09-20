@@ -12,17 +12,20 @@ Introducir a los participantes en el uso de las máquinas de coser a través de 
 La dinámica de la actividad introductoria es teórico-práctica, colaborativa y demostrativa. Cada participante tendrá la posibilidad de conocer el funcionamiento de cada máquina, su uso especializado y la posibilidad de coser una pieza textil básica. 
 
 ### Temáticas 
-- **Textil, patronaje, corte, confección, diseño de vestuario y accesorios. 
-- **Reciclaje
-- **Customizaje 
+- *Textil, patronaje, corte, confección, diseño de vestuario y accesorios. 
+- *Reciclaje
+- *Customizaje 
+
 
 ## Contenido y desarrollo
 
 - **Introducción** (15m). 
-- **Descripción de cada máquina de coser, usabilidad, normas de uso y seguridad básica. 
+- *Descripción de cada máquina de coser, usabilidad, normas de uso y seguridad básica. 
 
-![Máquina plana](http://support.brother.com/g/b/img/product/hf_ps21eus.jpg)
+![Máquina plana](http://static.bootic.com/_pictures/1561455/brother-pacesetter-ps21.jpg)
+
 ![Máquina Fileteadora](https:)
+
 ![Máquina Recubridora](https:)
 
 # GUIAS Y TUTORIALES

@@ -101,20 +101,20 @@ Ejercicios simultáneos según la capacidad de las máquinas, algunos participan
 Las telas para los ejercicios rápidos deben ser de diferentes calibres, texturas y tipo de fibras. Algodón y poliéster. 
 
 ### Materiales 
-Telas, preferiblemente recicladas
-Tijeras para tela 
-Hilos por máquinas
-Tiza para tela
-Lápiz
-Papel en pliegos
-Tijeras para papel
-Cinta para papel 
-Alfileres
-Deshebrador
-Tijera pequeña para rematar costura
-Plancha para pisar costuras
-Reglas escuadras y planas 
-Cinta métrica para tela
+* Telas, preferiblemente recicladas
+* Tijeras para tela 
+* Hilos por máquinas
+* Tiza para tela
+* Lápiz
+* Papel en pliegos
+* Tijeras para papel
+* Cinta para papel 
+* Alfileres
+* Deshebrador
+* Tijera pequeña para rematar costura
+* Plancha para pisar costuras
+* Reglas escuadras y planas 
+* Cinta métrica para tela
 
 Cada participante debe tener su propio costurero preferiblemente.
  

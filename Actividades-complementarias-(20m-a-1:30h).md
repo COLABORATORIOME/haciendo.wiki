@@ -12,3 +12,5 @@ Con pocos elementos se ensamblan unas gafas que permiten generar visiones estrob
 
 ### Paso a paso.   
 
+![](https://archive.org/download/GafasEstrober/COL-RF%20T%20Gafa%20estrober%20%20(16).JPG)
+

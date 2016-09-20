@@ -7,6 +7,7 @@
 Actividad introductoria al Laboratorio textil, la cual tiene como objetivo guiar a los participantes en el desarrollo de proyectos empleando técnicas para la creación, resignificación, experimentación y reciclaje entorno al diseño de una pieza textil.
 En esta actividad las personas conocen el uso general de las máquinas básicas de confección  (máquina plana, fileteadora y recubridora) su correcto uso, formas de trabajo y pasos a tener en cuanta en el momento de ensamblar una pieza textil. También consejos sobre telas y materiales. Se ilustra sobre  procesos básicos de corte y confección inicial.
 
+
 ### Objetivo de la actividad 
 Introducir a los participantes en el uso de las máquinas de coser a través de ejercicios prácticos con material reciclado. 
 
@@ -43,16 +44,54 @@ Se pueden diferenciar 3 grandes grupos de elementos distintos,  en función de s
 
 - **Elementos Transmisores** Son los encargados de transmitir el movimiento del motor a los órganos encargados de realizar el cosido, tales como: la correa, las poleas, y los árboles transmisores. 
 
-- ** Elementos Operadores** Son los que intervienen directamente en la formación de la puntada, tales como: La barra de agujas (que recibe el movimiento del Eje Superior por medio de un mecanismo excéntrico situado en la parte frontal de la Máquina), los dientes o mecanismos de transporte que recibe el movimiento del árbol Inferior, la aguja alojada en la barra de agujas, el prensatelas con mando de subida y bajada, la placa de aguja que cubre los dientes, la lanzadera o garfio situada en el extremo del árbol inferior y formando parte de ella, la caja de bobinas, donde se aloja la canilla.
-
+- **Elementos Operadores** Son los que intervienen directamente en la formación de la puntada, tales como: La barra de agujas (que recibe el movimiento del Eje Superior por medio de un mecanismo excéntrico situado en la parte frontal de la Máquina), los dientes o mecanismos de transporte que recibe el movimiento del árbol Inferior, la aguja alojada en la barra de agujas, el prensatelas con mando de subida y bajada, la placa de aguja que cubre los dientes, la lanzadera o garfio situada en el extremo del árbol inferior y formando parte de ella, la caja de bobinas, donde se aloja la canilla.
 
 ### Máquina Fileteadora
 
 ![Máquina Fileteadora](http://www.singerco.com/sfImageCachePlugin/cached_images/product_full_700x520-a44d9c342c00239ddbfcb17b6d2e967a526b7667.jpg)
 
+### Partes Fileteadora
+
+![Partes Fileteadora](http://3.bp.blogspot.com/-TkcnJKMcg6A/Tk_a2mXDTRI/AAAAAAAAAEU/UGdN_kZ9YeM/s1600/lina+fileteadora+001.jpg)
+
+Guía hilos: son los que conducen el hilo a la aguja
+Volante: acciona la Fileteadora manualmente
+Tornillo de Prensatela: regula la tensión para sostener la tela.
+Palanca Tira Hilo: suministra el hilo a la aguja.
+Tensor del Hilo de la Aguja: tensiona el hilo
+Tensor de Hilo de los Loopers: tensiona el hilo que pasa por los loopers.
+Barra de Prénsatela: sostiene la tela.
+Pie Prénsatela: sostiene el material cuando se realiza las costuras.
+Barra de la Aguja: sostiene y da movimiento a la aguja.
+Medidor de Lubricación: permite ver el nivel de aceite de la Fileteadora
+Regulador del Largo de la Puntada: da el tamaño de la puntada deseada.
+Loopers: da la lazada y junto con la aguja forma la cadeneta.
+Aguja: b27 y se coloca con la ranura larga hacia el frente.
+Porta conos: soporte para los hilos.
+Mesa: para colocar el material
+Estante: sostiene el cabezote y los pedales.
+Varilla de Embrague. Conecta el pedal con el embrague del motor.
+Pedales: hay 2 pedales uno para levantar el pie prénsatela, el otro para accionar la Fileteadora
+Transporte Diferencial: son dos dientes de arrastres que sirve para regular el movimiento de forma independiente según lo deseado y el material.
+Interruptor: es para el encendido y apagado de la Fileteadora.
+Embrague: acciona el movimiento de la Fileteadora
+Correa: transmite la fuerza del motor a la maquina.
+Polea: transmite el movimiento por medio de la correa
+
+TIPO DE PUNTADA
+La Fileteadora realiza una cadeneta y cuando lleva una segunda aguja realiza una puntada de seguridad.
+
+CAUSAS POR LAS QUE SE DESENEBRA Y SOLUCIÓN
+Hilo Enrredado,en alguna parte de la maquina, loopers mal enhebrados,guiahilos mal enhebrados o sueltos, aguja despuntada o mal colocada.
+
+Solución: mirar cuidadosamente todos los loopers y guiahilos por donde pasa el hilo y arreglarlos mirar que la aguja estas bien,ajustarla o cambiarla si esta rota o despuntada
+
 ### Máquina Recubridora
 
 ![Máquina Recubridora](http://brotherie.es/wp-content/uploads/2016/06/765215.jpg)
+
+### Manual de uso
+[Manual de uso ](http://www.manualslib.com/manual/22076/Brother-2340cv.html?page=23#manual)
 
 - **Corte molde básico** (30m). 
 Molde predeterminado diseñado por el Colaboratorio, los participantes trazan en la tela el molde para cortar. 
@@ -76,8 +115,8 @@ Tijera pequeña para rematar costura
 Plancha para pisar costuras
 Reglas escuadras y planas 
 Cinta métrica para tela
-
-Cada participante debe tener su propio costurero preferiblemente. 
+Cada participante debe tener su propio costurero preferiblemente.
+ 
 -----
 
 # GUIAS Y TUTORIALES

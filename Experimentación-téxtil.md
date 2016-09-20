@@ -1,7 +1,30 @@
 # ACTIVIDADES
 
-## Introducción a la maquila
+## Inducción a máquinas de coser (3h)
 
-En esta inducción las personas son introducidas a las máquinas básicas de confección  (máquina plana, filetiadora, recubridora) a su correcto uso, formas de trabajo y pasos a tener en cuanta, como también consejos sobre telas y materiales. Se ilustra sobre  procesos básicos de corte y confección inicial. 
+Actividad introductoria al Laboratorio textil, la cual tiene como objetivo guiar a los participantes en el desarrollo de proyectos empleando técnicas para la creación, resignificación, experimentación y reciclaje entorno al diseño de una pieza textil.
+En esta actividad las personas conocen el uso general de las máquinas básicas de confección  (máquina plana, fileteadora y recubridora) su correcto uso, formas de trabajo y pasos a tener en cuanta en el momento de ensamblar una pieza textil. También consejos sobre telas y materiales. Se ilustra sobre  procesos básicos de corte y confección inicial.
+
+### Objetivo de la actividad 
+Introducir a los participantes en el uso de las máquinas de coser a través de ejercicios prácticos con material reciclado. 
+
+## Metodología de desarrollo
+La dinámica de la actividad introductoria es teórico-práctica, colaborativa y demostrativa. Cada participante tendrá la posibilidad de conocer el funcionamiento de cada máquina, su uso especializado y la posibilidad de coser una pieza textil básica. 
+
+### Temáticas 
+- **Textil, patronaje, corte, confección, diseño de vestuario y accesorios. 
+- **Reciclaje
+- **Customizaje 
+
+## Contenido y desarrollo
+
+- **Introducción** (15m). 
+- **Descripción de cada máquina de coser, usabilidad, normas de uso y seguridad básica. 
+
+![Máquina plana](http://support.brother.com/g/b/img/product/hf_ps21eus.jpg)
+![Máquina Fileteadora](https:)
+![Máquina Recubridora](https:)
+
+# GUIAS Y TUTORIALES
 
 -----

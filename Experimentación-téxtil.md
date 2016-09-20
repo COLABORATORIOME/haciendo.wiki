@@ -22,13 +22,13 @@ La dinámica de la actividad introductoria es teórico-práctica, colaborativa y
 
 ## Contenido y desarrollo
 
-- **Introducción** (15m). 
+### Introducción (15m). 
 Presentación sobre el lenguaje textil, tipos de telas, moldes y máquinas. El enfoque de la inducción especialmente va dirigida a la operabilidad de las máquinas y el uso de material reciclado. 
 
 - **Palabras claves** transformar, reutilizar, cambiar, depurar, reciclar, resignificar. 
 Material de apoyo visual.
 
-- **Descripción de cada máquina de coser, usabilidad, normas de uso y seguridad básica** (45m). 
+### Descripción de cada máquina de coser, usabilidad, normas de uso y seguridad básica (45m). 
 
 ### Máquina plana
 
@@ -54,29 +54,29 @@ Se pueden diferenciar 3 grandes grupos de elementos distintos,  en función de s
 
 ![Partes Fileteadora](http://3.bp.blogspot.com/-TkcnJKMcg6A/Tk_a2mXDTRI/AAAAAAAAAEU/UGdN_kZ9YeM/s1600/lina+fileteadora+001.jpg)
 
-Guía hilos: son los que conducen el hilo a la aguja
-Volante: acciona la Fileteadora manualmente
-Tornillo de Prensatela: regula la tensión para sostener la tela.
-Palanca Tira Hilo: suministra el hilo a la aguja.
-Tensor del Hilo de la Aguja: tensiona el hilo
-Tensor de Hilo de los Loopers: tensiona el hilo que pasa por los loopers.
-Barra de Prénsatela: sostiene la tela.
-Pie Prénsatela: sostiene el material cuando se realiza las costuras.
-Barra de la Aguja: sostiene y da movimiento a la aguja.
-Medidor de Lubricación: permite ver el nivel de aceite de la Fileteadora
-Regulador del Largo de la Puntada: da el tamaño de la puntada deseada.
-Loopers: da la lazada y junto con la aguja forma la cadeneta.
-Aguja: b27 y se coloca con la ranura larga hacia el frente.
-Porta conos: soporte para los hilos.
-Mesa: para colocar el material
-Estante: sostiene el cabezote y los pedales.
-Varilla de Embrague. Conecta el pedal con el embrague del motor.
-Pedales: hay 2 pedales uno para levantar el pie prénsatela, el otro para accionar la Fileteadora
-Transporte Diferencial: son dos dientes de arrastres que sirve para regular el movimiento de forma independiente según lo deseado y el material.
-Interruptor: es para el encendido y apagado de la Fileteadora.
-Embrague: acciona el movimiento de la Fileteadora
-Correa: transmite la fuerza del motor a la maquina.
-Polea: transmite el movimiento por medio de la correa
+* Guía hilos: son los que conducen el hilo a la aguja
+* Volante: acciona la Fileteadora manualmente
+* Tornillo de Prensatela: regula la tensión para sostener la tela.
+* Palanca Tira Hilo: suministra el hilo a la aguja.
+* Tensor del Hilo de la Aguja: tensiona el hilo
+* Tensor de Hilo de los Loopers: tensiona el hilo que pasa por los loopers.
+* Barra de Prénsatela: sostiene la tela.
+* Pie Prénsatela: sostiene el material cuando se realiza las costuras.
+* Barra de la Aguja: sostiene y da movimiento a la aguja.
+* Medidor de Lubricación: permite ver el nivel de aceite de la Fileteadora
+* Regulador del Largo de la Puntada: da el tamaño de la puntada deseada.
+* Loopers: da la lazada y junto con la aguja forma la cadeneta.
+* Aguja: b27 y se coloca con la ranura larga hacia el frente.
+* Porta conos: soporte para los hilos.
+* Mesa: para colocar el material
+* Estante: sostiene el cabezote y los pedales.
+* Varilla de Embrague. Conecta el pedal con el embrague del motor.
+* Pedales: hay 2 pedales uno para levantar el pie prénsatela, el otro para accionar la Fileteadora
+* Transporte Diferencial: son dos dientes de arrastres que sirve para regular el movimiento de forma independiente según lo deseado y el material.
+* Interruptor: es para el encendido y apagado de la Fileteadora.
+* Embrague: acciona el movimiento de la Fileteadora
+* Correa: transmite la fuerza del motor a la maquina.
+* Polea: transmite el movimiento por medio de la correa
 
 TIPO DE PUNTADA
 La Fileteadora realiza una cadeneta y cuando lleva una segunda aguja realiza una puntada de seguridad.
@@ -93,10 +93,10 @@ Solución: mirar cuidadosamente todos los loopers y guiahilos por donde pasa el 
 ### Manual de uso
 [Manual de uso ](http://www.manualslib.com/manual/22076/Brother-2340cv.html?page=23#manual)
 
-- **Corte molde básico** (30m). 
+### Corte molde básico (30m). 
 Molde predeterminado diseñado por el Colaboratorio, los participantes trazan en la tela el molde para cortar. 
 
-- **Ensamblaje y costura pieza textil** (90m)
+### Ensamblaje y costura pieza textil (90m)
 Ejercicios simultáneos según la capacidad de las máquinas, algunos participantes cosen en retazos para familiarizarse con la máquina y otros empiezan a ensamblar la pieza textil. 
 Las telas para los ejercicios rápidos deben ser de diferentes calibres, texturas y tipo de fibras. Algodón y poliéster. 
 
@@ -115,6 +115,7 @@ Tijera pequeña para rematar costura
 Plancha para pisar costuras
 Reglas escuadras y planas 
 Cinta métrica para tela
+
 Cada participante debe tener su propio costurero preferiblemente.
  
 -----

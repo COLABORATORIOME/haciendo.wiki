@@ -1,4 +1,5 @@
-![coser](http://maquinasdecoseronline.com/wp-content/uploads/2015/04/agujas_de_maquinas_de_coser.j)
+![coser](http://maquinasdecoseronline.com/wp-content/uploads/2015/04/agujas_de_maquinas_de_coser.jpg)
+
 # ACTIVIDADES
 
 ## Inducción a máquinas de coser (3h)

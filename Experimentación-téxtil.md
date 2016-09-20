@@ -22,9 +22,15 @@ La dinámica de la actividad introductoria es teórico-práctica, colaborativa y
 - **Introducción** (15m). 
 - **Descripción de cada máquina de coser, usabilidad, normas de uso y seguridad básica** (45m). 
 
+### Máquina plana
+
 ![Máquina plana](http://static.bootic.com/_pictures/1561455/brother-pacesetter-ps21.jpg)
 
+### Máquina Fileteadora
+
 ![Máquina Fileteadora](http://www.singerco.com/sfImageCachePlugin/cached_images/product_full_700x520-a44d9c342c00239ddbfcb17b6d2e967a526b7667.jpg)
+
+### Máquina Recubridora
 
 ![Máquina Recubridora](http://brotherie.es/wp-content/uploads/2016/06/765215.jpg)
 -----

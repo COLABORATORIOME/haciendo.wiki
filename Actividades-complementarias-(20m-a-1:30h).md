@@ -2,15 +2,17 @@
 
 ## Gafas estroboscópicas (40m a 1h)
 
+![](https://archive.org/download/GafasEstrober/estrober(2).JPG)
+
 Con pocos elementos se ensamblan unas gafas que permiten generar visiones estroboscópicas bajo un sencillo mecanismo que genera un efecto óptico al intercalar la visión de ambos ojos. Esto con la idea de experimentar fenómenos de percepción visual como velocidad, movimiento y coordinación, al producir un movimiento ilusorio como el usado en las proyecciones cinematográficas para dar continuidad, pero que en el caso de la realidad simula y recorta el movimiento, que al variar la velocidad del intervalo se observan fenómenos imperceptibles por la velocidad normal del ojo o se generar ilusiones ópticas que ayudan a la comprensión de cómo se percibe la realidad y la continuidad. 
 
 ### Contenido y desarrollo
 
-* **Ensamble de las gafas** (20m). Se ensamblan las diferentes partes (gafas, motor DC, potenciometro, disco de cartón o fomi negro) usando silicona caliente según paso a paso (más abajo). 
+* **Ensamble de las gafas** (20m). Se ensamblan las diferentes partes (gafas, motor DC, potenciometro, disco de cartón o fomi negro) usando silicona caliente según paso a paso. 
 * **Experimentos de percepción** (10m). Usando las gafas los participantes observan la realidad buscando fenómentos visuales que pueden ser afectados teniendo en cuenta la variable velocidad y evento observado. 
 * **Compartiendo experiencias** (10m). Los participantes cuentan sus distintas experiencias intentando explicar el fenómeno percibido e invita a los demás a expermentar el mismo a los demás participantes. El mediador explica el fenómeno estoboscópico e ilustra con más ejemplos. 
 
-### Paso a paso.   
+--------
 
-![](https://ia801506.us.archive.org/22/items/GafasEstrober/IMG_0466.JPG)
+## Piano eléctrico de papel 
 

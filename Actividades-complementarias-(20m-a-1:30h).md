@@ -1,8 +1,7 @@
 # ACTIVIDADES
 
 ## Gafas estroboscópicas (40m a 1h)
-
-![](https://ia601506.us.archive.org/22/items/GafasEstrober/estrober2.JPG)
+![](https://archive.org/download/GafasEstrober/COL-RF Gafa estrober(3).JPG)
 
 Con pocos elementos se ensamblan unas gafas que permiten generar visiones estroboscópicas bajo un sencillo mecanismo que genera un efecto óptico al intercalar la visión de ambos ojos. Esto con la idea de experimentar fenómenos de percepción visual como velocidad, movimiento y coordinación, al producir un movimiento ilusorio como el usado en las proyecciones cinematográficas para dar continuidad, pero que en el caso de la realidad simula y recorta el movimiento, que al variar la velocidad del intervalo se observan fenómenos imperceptibles por la velocidad normal del ojo o se generar ilusiones ópticas que ayudan a la comprensión de cómo se percibe la realidad y la continuidad. 
 

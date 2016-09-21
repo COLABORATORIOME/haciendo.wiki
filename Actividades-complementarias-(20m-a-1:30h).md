@@ -13,5 +13,5 @@ Con pocos elementos se ensamblan unas gafas que permiten generar visiones estrob
 
 --------
 
-## Piano eléctrico de papel 
+## oscilador de transistores de papel 
 

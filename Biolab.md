@@ -18,7 +18,7 @@ Al final se hará una muestra interactiva con ayuda de arduino, en una video-ins
 
 ### Contenido y desarrollo
 
-* **Microscopia DIY** (1.30h). Construcción de tres tipos de microscopios.
+**Microscopia DIY** (1.30h). Construcción de tres tipos de microscopios.
 
 1. Microscopio con cámara web.
 2. Microscopia con reflejo láser. 
@@ -31,7 +31,7 @@ Materiales:
 - 15 lente plano-convexo.  
 - 15 Estructuras de acrílico. http://www.parqueexplora.org/colaboratorio/paso-a-paso/guia-micro-macro/    
 
-* **Cultivo** (1.30h). Preparación de medios de cultivo y colección de microorganismos. 
+**Cultivo** (1.30h). Preparación de medios de cultivo y colección de microorganismos. 
 
 Materiales: 
 
@@ -41,7 +41,7 @@ Materiales:
 - Agar Agar x 100g. 
 
 
-* **Muestra y visualización** (3h). Capturas de crecimiento y Time-lapse con processing, fotografías y mezcla de imágenes.
+**Muestra y visualización** (3h). Capturas de crecimiento y Time-lapse con processing, fotografías y mezcla de imágenes.
 
 Materiales:
 

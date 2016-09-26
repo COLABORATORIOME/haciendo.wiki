@@ -28,7 +28,7 @@ Materiales:
 5 cámaras web.
 5 punteros Láser.
 15 lente plano-convexo.  
-15 Estructuras de acrílico.    
+15 Estructuras de acrílico. http://www.parqueexplora.org/colaboratorio/paso-a-paso/guia-micro-macro/    
 
 * **Cultivo** (1.30h). Preparación de medios de cultivo y colección de microorganismos. 
 

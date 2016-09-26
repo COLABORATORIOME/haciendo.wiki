@@ -16,7 +16,7 @@ Durante el laboratorio se ensamblarán tres tipos de microscopios DIY con los cu
 
 Al final se hará una muestra interactiva con ayuda de arduino, en una video-instalación interactiva construida entre todos los participantes.   
 
-##Contenido y desarrollo
+### Contenido y desarrollo
 
 * **Microscopia DIY** (1.30h). Construcción de tres tipos de microscopios.
 

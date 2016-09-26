@@ -8,7 +8,7 @@ Por medio de ejercicios simples se hace un acercamiento a conceptos básicos de 
 
 * Circuitos básicos con plastilina (1h). Direfencias entre circuitos en serie y paralelo. Ley de ohm. 
 
-Guía:http://www.n5dux.com/ham/files/pdf/Forrest%20Mims%20-%20Getting%20Started%20in%20Electronics.pdf   
+Guía: http://www.n5dux.com/ham/files/pdf/Forrest%20Mims%20-%20Getting%20Started%20in%20Electronics.pdf   
 * Oscilador básico de transistores (30m). Introducción a componentes electrónicos: transistores, resistencias, condensadores. Lectura de esquemáticos. 
 * Experimentación con el 555 (1:30h). Circuitos en protoboard. Lectura de esquemáticos. 
 
@@ -20,6 +20,14 @@ Circuitos basados en el libro de Forrest Mims. 555 Timer IC circuits: http://www
 
 Los objetos electrónicos obsoletos o dañados tienen un gran potencial creativo, ya que la mayoria de sus mecanismos pueden ser reparados, re-usados, alterados o se pueden ensamblar entre sí creando nuevos objetos.   
 Este laboratorio es una invitación a descubrir el mundo de la electrónica, abriendo, desbaratando y rompiendo objetos con la idea de ver con lupa su interior y enterarse de como las cosas funcionan y cómo se puede dar vida a muchos de estos componentes. 
+
+Materiales:
+* Todo tipo de basura electrónica
+
+Herramientas:
+* Destornilladores
+* Martillos
+* Pistolas de calor
 
 
 -----   

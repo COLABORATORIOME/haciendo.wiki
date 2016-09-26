@@ -14,7 +14,7 @@ MICROmacro es un laboratorio de exploración del entorno microscópico y visuali
 
 Durante el laboratorio se ensamblarán tres tipos de microscopios DIY con los cuales observaremos y se harán fotografías y videos del entorno microscópico del colaboratorio. También se colectarán microorganismos usando medios de cultivo caseros para observar su crecimiento usando cámaras web y processing.
 
-Al final se hará una muestra interactiva con ayuda de arduino, en una video-instalación interactiva construida entre todos los participantes.   
+Al final se hará una muestra interactiva con ayuda de arduino, en una video-instalación construida entre todos los participantes.   
 
 ### Contenido y desarrollo
 

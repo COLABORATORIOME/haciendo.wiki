@@ -28,7 +28,8 @@ Agar Agar x 100g.
 
 Materiales:
 Computadores con processing.
-Videobeam. 
+Videobeam.
+ 
 -----
 
 # Tiempo de ciencia. Experiencias de laboratorio

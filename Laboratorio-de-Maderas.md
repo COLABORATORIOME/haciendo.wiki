@@ -13,6 +13,8 @@ ver. http://www.instructables.com/lesson/Welcome-to-Woodworking-1/
 
 - **Experiencia práctica con objetos en elaboración** (1:30m). Con base en la instrucción anterior las personas podrán manipular cada una de las herramientas (con supervisión y sugerencias del mediador) comprendiendo más de cerca su funcionamiento con tareas que involucran más que todo corte y ensamble a través de objetos de construcción en proceso presentes en el espacio de taller. Solo podrán acceder a las máquinas las personas que cumplan con el vestuario apropiado. 
 
+-----
+
 ## Laboratorio de maderas (11h)
 
 Se constituye como un espacio de formación grupal donde se construirá de cero un objeto sencillo (silla, butaca, mesa, juguete, entre otros), usando en su mayoría material reciclado (estibas) y de bajo coste.  Cada sesión se plantea como una oportunidad de incrementar los conocimientos sobre la construcción y desarrollo de objetos de madera, aplicando una pedagogía colectiva (el que más sabe le enseña al otro) creando una cadena de auto-didactas-colaborativas que permite avanzar y profundizar conocimientos por parte de todos los miembros del grupo sin importar su edad o pre-conocimientos.   

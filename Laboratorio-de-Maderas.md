@@ -31,7 +31,9 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
  
 - tiempo extra de taller (3h). Tiempo extra en el taller en caso de ser necesario. 
 
-### Actividades del laboratorio (testing)
+## Actividades del laboratorio (testing)
+
+###Construcción de una cama de cultivo, jardinería urbana. 
 
 * **Estibas. separación y recuperación de material reciclado.** Usando herramientas de mano como el martillo, la lijadora y la caladora de mano se recuperar y preparar material reciclado para ser usado. 
 

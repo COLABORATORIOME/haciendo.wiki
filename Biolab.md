@@ -20,9 +20,9 @@ Al final se hará una muestra interactiva con ayuda de arduino, en una video-ins
 
 * **Microscopia DIY** (1.30h). Construcción de tres tipos de microscopios.
 
-1ro. Microscopio con cámara web.
-2do. Microscopia con reflejo láser. 
-3ro. Microscopio para celular.
+1. Microscopio con cámara web.
+2. Microscopia con reflejo láser. 
+3. Microscopio para celular.
 
 Materiales: 
 

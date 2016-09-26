@@ -16,11 +16,10 @@ Circuitos basados en el libro de Forrest Mims. 555 Timer IC circuits: http://www
 
 -----
 
-## Electrópsias. 
+## Desarma para armar. (electrópsias)  
 
-Los objetos electrónicos obsoletos o dañados tienen un gran potencial creativo, ya que la mayoria de sus mecanismos pueden ser reparados, re-usados, alterados o se pueden ensamblar entre sí creando nuevos objetos. Como tam  
-
-Este laboratorio es una invitación a descubrir e introducirse en el mundo de la electrónica, abriendo, desbaratando y rompiendo objetos cuyo interior es desconocido. 
+Los objetos electrónicos obsoletos o dañados tienen un gran potencial creativo, ya que la mayoria de sus mecanismos pueden ser reparados, re-usados, alterados o se pueden ensamblar entre sí creando nuevos objetos.   
+Este laboratorio es una invitación a descubrir el mundo de la electrónica, abriendo, desbaratando y rompiendo objetos con la idea de ver con lupa su interior y enterarse de como las cosas funcionan y cómo se puede dar vida a muchos de estos componentes. 
 
 
 -----   

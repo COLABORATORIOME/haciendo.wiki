@@ -12,6 +12,7 @@ Se busca apoyar el movimiento de ciencia ciudadana como una forma de divulgar y 
 
 * **Microscopia DIY** (1.30h). Construcción de tres tipos de microscopios.
 
+Materiales: 
 5 cámaras web.
 10 punteros Láser.
 10 lentes de amplificación.  

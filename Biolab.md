@@ -26,37 +26,37 @@ Al final se hará una muestra interactiva con ayuda de arduino, en una video-ins
 
 Materiales: 
 
-5 cámaras web.
-5 punteros Láser.
-15 lente plano-convexo.  
-15 Estructuras de acrílico. http://www.parqueexplora.org/colaboratorio/paso-a-paso/guia-micro-macro/    
+- 5 cámaras web.
+- 5 punteros Láser.
+- 15 lente plano-convexo.  
+- 15 Estructuras de acrílico. http://www.parqueexplora.org/colaboratorio/paso-a-paso/guia-micro-macro/    
 
 * **Cultivo** (1.30h). Preparación de medios de cultivo y colección de microorganismos. 
 
 Materiales: 
 
-15 Cajas petri.
-15 barras caldo de gallina.
-Gelatina sin sabor x 1 kilo.
-Agar Agar x 100g. 
+- 15 Cajas petri.
+- 15 barras caldo de gallina.
+- Gelatina sin sabor x 1 kilo.
+- Agar Agar x 100g. 
 
 
 * **Muestra y visualización** (3h). Capturas de crecimiento y Time-lapse con processing, fotografías y mezcla de imágenes.
 
 Materiales:
 
-Computadores con processing.
-Videobeam.
-Arduino. 
-Sensor de movimiento PIR. 
+- Computadores con processing.
+- Videobeam.
+- Arduino. 
+- Sensor de movimiento PIR. 
  
 -----
 
 ## Tiempo de ciencia. Experiencias de laboratorio
 
 
-
 -----
+
 # Guias y tutoriales
 
 Gaudilabs http://www.gaudi.ch/GaudiLabs/

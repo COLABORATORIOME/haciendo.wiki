@@ -10,6 +10,8 @@ Se busca apoyar el movimiento de ciencia ciudadana como una forma de divulgar y 
 
 (10-15 personas).
 
+![](https://c7.staticflickr.com/1/557/18944329294_4c760cf7f4_z.jpg)
+
 MICROmacro es un laboratorio de exploración del entorno microscópico y visualización del mismo usando herramientas hackeadas y procedimientos de laboratorio de bajo costo, como software y hardware libre (arduino-processing).
 
 Durante el laboratorio se ensamblarán tres tipos de microscopios DIY con los cuales observaremos y se harán fotografías y videos del entorno microscópico del colaboratorio. También se colectarán microorganismos usando medios de cultivo caseros para observar su crecimiento usando cámaras web y processing.

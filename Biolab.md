@@ -6,7 +6,7 @@ Se busca apoyar el movimiento de ciencia ciudadana como una forma de divulgar y 
 
 #Actividadades
 
-## Mapeo y visualización de microorganismos.  (MICROmacro en el biolaboratorio).
+## Mapeo y visualización de microorganismos.  (MICROmacro).
 
 (10-15 personas).
 

@@ -1,8 +1,10 @@
-# Inducción a la electrónica (3h)
+# Actividades
+
+## Inducción a la electrónica (3h)
 
 Por medio de ejercicios simples se hace un acercamiento a conceptos básicos de electrónica: tipos de circuitos, tipos de electrícidad, componentes electrónicos, esquemáticos y prototipado de circuitos. Se usa plastilina conductiva y protoboard para experimentar. 
 
-## Contenido y desarrollo 
+### Contenido y desarrollo 
 
 * Circuitos básicos con plastilina (1h). Direfencias entre circuitos en serie y paralelo. Ley de ohm. 
 

@@ -31,6 +31,8 @@ Se constituye como un espacio de formación grupal donde se construirá de cero 
  
 - tiempo extra de taller (3h). Tiempo extra en el taller en caso de ser necesario. 
 
+-----
+
 ## Actividades del laboratorio (testing)
 
 ###Construcción de una cama de cultivo, jardinería urbana. 
@@ -71,11 +73,14 @@ Ver. http://bricolaje.facilisimo.com/reportajes/carpinteria/tipos-de-ensamble_95
 ver. https://quimicasthai.wordpress.com/2010/04/21/%C2%BFbarniz-pintura-esmalte-laca/
 ver. http://es.wikihow.com/pintar-madera
 
+-----
 # GUIAS Y TUTORIALES
 
 http://ecoinventos.com/planos-construir-muebles-madera/
 tocomadera.org/manuales/
 ![](http://i0.wp.com/ecoinventos.com/wp-content/uploads/2016/06/Mesa-de-estudio.jpg?w=588)
+
+-----
 
 ## Sillas
 

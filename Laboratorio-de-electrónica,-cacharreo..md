@@ -13,12 +13,15 @@ Guía:http://www.n5dux.com/ham/files/pdf/Forrest%20Mims%20-%20Getting%20Started%
 * Experimentación con el 555 (1:30h). Circuitos en protoboard. Lectura de esquemáticos. 
 
 Circuitos basados en el libro de Forrest Mims. 555 Timer IC circuits: http://www.n5dux.com/ham/files/pdf/Forrest%20Mims%20-%20555%20Timer%20IC%20Circuits.pdf
+
 -----
+
 ## Electropsias. 
 
 
 
 -----   
+
 # Referentes
 
 Climbing and Walking Robots http://www.intechopen.com/books/climbing-and-walking-robots/a-survey-of-technologies-and-applications-for-climbing-robots-locomotion-and-adhesion

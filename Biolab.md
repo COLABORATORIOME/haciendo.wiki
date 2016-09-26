@@ -6,16 +6,26 @@ Se busca apoyar el movimiento de ciencia ciudadana como una forma de divulgar y 
 
 #Actividadades
 
-## Mapeo y visualización de microorganismos.  (MICROmacro en el colaboratorio) 
+## Mapeo y visualización de microorganismos.  (MICROmacro en el biolaboratorio).
 
-(15 personas).
+(10-15 personas).
+
+MICROmacro es un laboratorio de exploración del entorno microscópico y visualización del mismo usando herramientas hackeadas y procedimientos de laboratorio de bajo costo, como software y hardware libre (arduino-processing).
+
+Durante el laboratorio se ensamblarán tres tipos de microscopios DIY con los cuales observaremos y se harán fotografías y videos del entorno microscópico del colaboratorio. También se colectarán microorganismos usando medios de cultivo caseros para observar su crecimiento usando cámaras web y processing.
+
+Al final se hará una muestra interactiva con ayuda de arduino, en una video-instalación interactiva construida entre todos los participantes.   
 
 * **Microscopia DIY** (1.30h). Construcción de tres tipos de microscopios.
 
+1ro. Microscopio con cámara web.
+2do. Microscopia con reflejo láser. 
+3ro. Microscopio para celular.
+
 Materiales: 
 5 cámaras web.
-10 punteros Láser.
-10 lentes de amplificación.  
+5 punteros Láser.
+15 lente plano-convexo.  
 15 Estructuras de acrílico.    
 
 * **Cultivo** (1.30h). Preparación de medios de cultivo y colección de microorganismos. 

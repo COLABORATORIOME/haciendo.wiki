@@ -23,6 +23,7 @@ Este laboratorio es una invitación a descubrir el mundo de la electrónica, abr
 
 Materiales:
 * Todo tipo de basura electrónica
+* tapabocas
 
 Herramientas:
 * Destornilladores

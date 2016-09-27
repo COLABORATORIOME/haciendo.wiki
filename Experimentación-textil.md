@@ -120,7 +120,7 @@ Cada participante debe tener su propio costurero preferiblemente.
  
 -----
 
-# GUIAS Y TUTORIALES
+# GUÍAS Y TUTORIALES
 
 
 

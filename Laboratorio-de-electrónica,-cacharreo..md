@@ -39,6 +39,10 @@ Climbing and Walking Robots http://www.intechopen.com/books/climbing-and-walking
 
 NSDUX Ham Radio http://www.n5dux.com/ham/files/pdf/index.php
 
+Programas para la simulación de circuitos electrónicos online.
+
+http://www.fullaprendizaje.com/2016/09/5-programas-para-la-simulacion-de-circuitos-electronicos-online..html
+
 ### 555
 
 piano http://www.instructables.com/id/Simple-Electronic-Piano/

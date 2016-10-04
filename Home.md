@@ -1,4 +1,4 @@
-# EL COLABORATORIO
+# Taller Público de Experimientación
 
 ![](http://www.parqueexplora.org/m21_gallery/47522.jpg)
 

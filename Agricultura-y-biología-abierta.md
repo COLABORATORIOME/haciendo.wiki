@@ -7,11 +7,13 @@ Este es un espacio de creación y discusión en temas como soberania alimentarí
 ##Contenidos y sesiones
 
 1. Socialización-presentación del grupo.
+
 2. Presentación de tipos de cultivos urbanos, ideación de diferentes camas de cultivos.
 
 3-4. Construcción colaborativa cama de cultivo para la terraza.
  
 5. Sistemas de riego. Presentación, muestra de tipos. 
+
 6. Ideación sistema de riego.
 
 7-8. Construcción colaborativa sistema de riego para cama de cultivo de la terraza.
@@ -19,9 +21,11 @@ Este es un espacio de creación y discusión en temas como soberania alimentarí
 9. Analisis de tipos de cultivo y suelos. 
 
 10-11. Preparación suelos. Siembra de semillas. 
+
 12. Cultivo.  
  
 13. Compostaje y tipos de compost. 
+
 14. Ideación composteras.
 
 15-16. COnstrucción compostera colaboratorio.   

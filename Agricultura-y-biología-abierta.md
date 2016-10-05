@@ -25,7 +25,7 @@ Este es un espacio de creación y discusión en temas como soberania alimentarí
 + Analisis de tipos de cultivo y suelos. * 
 + Preparación suelos. Siembra de semillas. ** 
 + Cultivo. *  
-** **
+
 **4 Compostaje.**
 
 + Compostaje y tipos de compost. * 

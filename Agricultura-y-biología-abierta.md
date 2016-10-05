@@ -4,23 +4,25 @@
 
 Este es un espacio de creación y discusión en temas como soberania alimentaría, agricultura, semillas, suelos y todo lo que incumbe el trabajo con la tierra. Se diseñarán sistemas de cultivo casero, sistemas de riego y compostaje, donde se pueda implementar conceptos y técnicas de cultivos tanto de alimentos como ornamental. Los asistentes diseñarán y construirán sistemas con base en las posibilidades del espacio donde se desea implementar el sistema. También se abordarán temas como compostaje casero, agricultura vertical, tratamiento de plantas sin químicos o tóxicos, tratamiento de agua y suelos.
 
-##Contenidos y sesiones
+##Contenidos y sesiones (*)
 
-1. Socialización-presentación del grupo.
-2. Presentación de tipos de cultivos urbanos, ideación de diferentes camas de cultivos.
-4. Construcción colaborativa cama de cultivo para la terraza.
- 
-5. Sistemas de riego. Presentación, muestra de tipos. 
-6. Ideación sistema de riego.
-8. Construcción colaborativa sistema de riego para cama de cultivo de la terraza.
+4 Modulos, 4 sesiones. 
 
-9. Analisis de tipos de cultivo y suelos. 
-11. Preparación suelos. Siembra de semillas. 
-12. Cultivo.  
++ Socialización-presentación del grupo. *
++ Presentación de tipos de cultivos urbanos, ideación de diferentes camas de cultivos.* 
++ Construcción colaborativa cama de cultivo para la terraza. **
  
-13. Compostaje y tipos de compost. 
-14. Ideación composteras.
-15-16. COnstrucción compostera colaboratorio.   
++ Sistemas de riego. Presentación, muestra de tipos. * 
++ Ideación sistema de riego. *
++ Construcción colaborativa sistema de riego para cama de cultivo de la terraza. **
+
++ Analisis de tipos de cultivo y suelos. * 
++ Preparación suelos. Siembra de semillas. ** 
++ Cultivo. *  
+ 
++ Compostaje y tipos de compost. * 
++ Ideación composteras. * 
++ COnstrucción compostera colaboratorio. **  
 
 # REFERENTES
 

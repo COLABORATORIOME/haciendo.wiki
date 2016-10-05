@@ -8,25 +8,25 @@ Este es un espacio de creación y discusión en temas como soberania alimentarí
 
 4 Modulos, 4 sesiones. 
 
-1 Cultivos urbanos.
+**1 Cultivos urbanos.**
 
 + Socialización-presentación del grupo. *
 + Presentación de tipos de cultivos urbanos, ideación de diferentes camas de cultivos.* 
 + Construcción colaborativa cama de cultivo para la terraza. **
 
-2 Sistemas de riego.
+**2 Sistemas de riego.**
  
 + Sistemas de riego. Presentación, muestra de tipos. * 
 + Ideación sistema de riego. *
 + Construcción colaborativa sistema de riego para cama de cultivo de la terraza. **
 
-3 Cultivo y suelos.
+**3 Cultivo y suelos.**
 
 + Analisis de tipos de cultivo y suelos. * 
 + Preparación suelos. Siembra de semillas. ** 
 + Cultivo. *  
- 
-4 Compostaje.
+** **
+**4 Compostaje.**
 
 + Compostaje y tipos de compost. * 
 + Ideación composteras. * 

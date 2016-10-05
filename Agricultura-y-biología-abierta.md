@@ -1,8 +1,27 @@
 # ACTIVIDADES
 
-## Laboratorio de Agricultura Urbana  
+## Laboratorio de Agricultura abierta 
 
-Se construirá un sistema de cultivo casero donde se pueda implementar conceptos y técnicas de cultivos tanto de alimentos como ornamental. Los asistentes diseñarán y construirán el sistema con base en las posibilidades del espacio donde se desea implementar el sistema. También se abordarán temas como compostaje casero, agricultura vertical, tratamiento de plantas sin químicos o tóxicos, tratamiento de agua y suelos.
+Este es un espacio de creación y discusión en temas como soberania alimentaría, agricultura, semillas, suelos y todo lo que incumbe el trabajo con la tierra. Se diseñarán sistemas de cultivo casero, sistemas de riego y compostaje, donde se pueda implementar conceptos y técnicas de cultivos tanto de alimentos como ornamental. Los asistentes diseñarán y construirán sistemas con base en las posibilidades del espacio donde se desea implementar el sistema. También se abordarán temas como compostaje casero, agricultura vertical, tratamiento de plantas sin químicos o tóxicos, tratamiento de agua y suelos.
+
+##Contenidos y sesiones
+
+* Socialización-presentación del grupo.
+* Presentación de tipos de cultivos urbanos, ideación de diferentes camas de cultivos.
+** Construcción colaborativa cama de cultivo para la terraza.
+ 
+
+* Sistemas de riego. Presentación, muestra de tipos. 
+* Ideación sistema de riego.
+** Construcción colaborativa sistema de riego para cama de cultivo de la terraza.
+
+* Analisis de tipos de cultivo y suelos. 
+** Preparación suelos. Siembra de semillas. 
+* Cultivo.  
+ 
+* Compostaje y tipos de compost. 
+* Ideación composteras.
+** COnstrucción compostera colaboratorio.   
 
 # REFERENTES
 

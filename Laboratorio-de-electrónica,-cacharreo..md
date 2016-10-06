@@ -163,6 +163,6 @@ Potenciometro digital http://www.instructables.com/id/Digital-Potentiometer-MCP4
 
 Sistema para panel solar DIY http://www.instructables.com/id/DIY-AUTOMATIC-SOLAR-CHARGE-CONTROLLER/?ALLSTEPS
 
-![]{https://cdn.instructables.com/FXW/R3ZQ/ITUQYZFJ/FXWR3ZQITUQYZFJ.MEDIUM.jpg}
+![](https://cdn.instructables.com/FXW/R3ZQ/ITUQYZFJ/FXWR3ZQITUQYZFJ.MEDIUM.jpg)
 
 

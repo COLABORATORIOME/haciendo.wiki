@@ -32,9 +32,7 @@ Organizador con botellas pet
 
 ![](http://www.latesthandmade.com/wp-content/uploads/2012/07/Finalized-DIY-Plastic-Purse-Project.jpg)
 
-http://www.uaua.info/pictures_ckfinder/images/No-Sew-Zipper-Cases-from-old-SODA-or-water-BOTTLES-3(1).jpg
-
-
+![](http://www.uaua.info/pictures_ckfinder/images/No-Sew-Zipper-Cases-from-old-SODA-or-water-BOTTLES-3(1).jpg)
 
 
 

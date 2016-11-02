@@ -12,6 +12,20 @@ Con pocos elementos se ensamblan unas gafas que permiten generar visiones estrob
 * **Compartiendo experiencias** (10m). Los participantes cuentan sus distintas experiencias intentando explicar el fenómeno percibido e invita a los demás a expermentar el mismo a los demás participantes. El mediador explica el fenómeno estoboscópico e ilustra con más ejemplos. 
 
 --------
+rotocopter
 
-## oscilador de transistores de papel 
+https://www.exploratorium.edu/science_explorer/roto-copter.html
+
+operacion 
+
+http://makercamp.com/projects/makey-makey-makey-operation
+
+bombas de semillas
+
+http://makercamp.com/projects/seed-bombs
+
+automata
+
+http://makercamp.com/projects/paper-craft-automata
+
 

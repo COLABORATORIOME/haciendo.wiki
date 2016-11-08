@@ -4,7 +4,7 @@
 
 Usando un par de botellas pets recicladas y una cremallera se ensambla una sencilla cartuchera para guardar cosas. 
 
-![](https://ia801500.us.archive.org/21/items/cartucheraPET/PET.JPG)
+![](https://www.archive.org/download/cartucheraPET/PET.JPG)
 
 -----
 

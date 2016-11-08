@@ -1,5 +1,19 @@
 # ACTIVIDADES
 
+## Cartuchera pet (20-40m)
+
+Usando un par de botellas pets recicladas y una cremallera se ensambla una sencilla cartuchera para guardar cosas. 
+
+![](https://archive.org/download/cartucheraPET/PET.JPG)
+
+-----
+
+# Espacio interactivo - sintetizador (20-40m)
+
+Usando un makey-makey , soundplant y materiales reciclados, objetos metálicos y conductores, plastilina conductiva, el cuerpo, se retará a los participantes a crear una interfaz física musical que sea accionada de varias maneras y con distintos objetos y materiales.
+
+-----
+
 ## Gafas estroboscópicas (40m a 1h)
 https://archive.org/details/GafasEstrober
 
@@ -28,11 +42,7 @@ automata
 
 http://makercamp.com/projects/paper-craft-automata
 
-Organizador con botellas pet
 
-![](http://www.latesthandmade.com/wp-content/uploads/2012/07/Finalized-DIY-Plastic-Purse-Project.jpg)
-
-![](http://www.uaua.info/pictures_ckfinder/images/No-Sew-Zipper-Cases-from-old-SODA-or-water-BOTTLES-3(1).jpg)
 
 
 

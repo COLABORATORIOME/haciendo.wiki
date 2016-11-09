@@ -7,6 +7,8 @@ Usando un par de botellas pets recicladas y una cremallera se ensambla una senci
 
 ![](https://www.archive.org/download/cartucheraPET/PET.JPG)
 
+tetrapak 
+
 ![](https://creativeneko.files.wordpress.com/2015/11/213f9-penstand.png)
 
 -----

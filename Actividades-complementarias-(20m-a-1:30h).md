@@ -11,6 +11,11 @@ tetrapak
 
 ![](https://creativeneko.files.wordpress.com/2015/11/213f9-penstand.png)
 
+billeteras
+
+![](https://s-media-cache-ak0.pinimg.com/564x/a1/d0/b3/a1d0b3b3ce6afb01814299a6d848f1e8.jpg)
+
+
 -----
 
 # Espacio interactivo - sintetizador (20-40m)

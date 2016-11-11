@@ -1,5 +1,15 @@
 # ACTIVIDADES
 
+## laboratorio de reciclado y prototipado rápido
+
+
+
+lampara
+
+![](http://www.muyingenioso.com/lampara-con-botellas-de-plastico/)
+
+![](https://s-media-cache-ak0.pinimg.com/564x/ab/e5/b9/abe5b91fb84921a08ac57c603d0a3289.jpg)
+
 juego
 
 ![](https://s-media-cache-ak0.pinimg.com/564x/3c/c1/ab/3cc1ab554e2efe50b7f31a5b4b1ed6ae.jpg)
@@ -31,6 +41,8 @@ Amplificador para teléfono
 Matera - sistema de riego
 
 ![](https://cdn.instructables.com/F7L/6JFQ/GSRO60IC/F7L6JFQGSRO60IC.RECT2100.jpg)
+
+![](https://s-media-cache-ak0.pinimg.com/564x/0e/2e/fd/0e2efd81ff9cd4da42d8aba67bd1b2a3.jpg)
 
 
 

@@ -1,5 +1,9 @@
 # ACTIVIDADES
 
+juego
+
+![](https://s-media-cache-ak0.pinimg.com/564x/3c/c1/ab/3cc1ab554e2efe50b7f31a5b4b1ed6ae.jpg)
+
 ## Cartuchera pet (20-40m)
 
 Usando un par de botellas pets recicladas y una cremallera se ensambla una sencilla cartuchera para guardar cosas. 

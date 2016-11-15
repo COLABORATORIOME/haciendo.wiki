@@ -2,6 +2,14 @@
 
 ## laboratorio de reciclado y prototipado rápido
 
+dispensador 
+
+![](http://www.pawbuzz.com/wp-content/uploads/sites/551/2015/03/OBN-DIY-Plastic-Bottle-Pet-Feeder.jpg)
+
+canasta
+
+![](http://www.diyandmag.com/wp-content/uploads/2014/10/8-Great-Recycling-Projects-With-Pet-Plastic-5.jpeg)
+
 lampara
 
 ![](http://www.muyingenioso.com/lampara-con-botellas-de-plastico/)
@@ -46,6 +54,17 @@ maquina para cortar y hacer hilo con pet
 
 https://es.pinterest.com/pin/16325617378634078/
 
+juguete
+
+![](http://www.fabdiy.com/wp-content/images/DIY-PET-Bottle-Children-Toy.jpg)
+
+caja laberinto
+
+![](http://www.fabdiy.com/wp-content/images/DIY-CD-Case-Maze-Toy.jpg)
+
+escoba 
+
+![](http://static.boredpanda.com/blog/wp-content/uploads/2014/07/plastic-bottles-recycling-ideas-28.jpg)
 
 
 -----

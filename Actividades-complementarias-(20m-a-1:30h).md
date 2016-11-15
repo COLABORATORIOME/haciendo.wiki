@@ -2,8 +2,6 @@
 
 ## laboratorio de reciclado y prototipado rápido
 
-
-
 lampara
 
 ![](http://www.muyingenioso.com/lampara-con-botellas-de-plastico/)
@@ -43,6 +41,10 @@ Matera - sistema de riego
 ![](https://cdn.instructables.com/F7L/6JFQ/GSRO60IC/F7L6JFQGSRO60IC.RECT2100.jpg)
 
 ![](https://s-media-cache-ak0.pinimg.com/564x/0e/2e/fd/0e2efd81ff9cd4da42d8aba67bd1b2a3.jpg)
+
+maquina para cortar y hacer hilo con pet 
+
+https://es.pinterest.com/pin/16325617378634078/
 
 
 

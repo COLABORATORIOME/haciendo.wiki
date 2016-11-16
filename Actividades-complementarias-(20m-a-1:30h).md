@@ -61,6 +61,10 @@ Cartuchera tetrapak.
 
 ![](https://creativeneko.files.wordpress.com/2015/11/213f9-penstand.png)
 
+![](http://www.greendiary.com/wp-content/uploads/2012/07/recycled_milk_carton_wallet_5jgcr.jpg)
+
+![](http://wendyswohnzimmer.de/wp-content/uploads/2016/03/Upcycling-Tetra-Pak_2-810x582.jpg)
+
 billeteras tetrapak.
 
 ![](https://s-media-cache-ak0.pinimg.com/564x/a1/d0/b3/a1d0b3b3ce6afb01814299a6d848f1e8.jpg)

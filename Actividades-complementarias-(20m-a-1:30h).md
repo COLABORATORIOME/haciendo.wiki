@@ -84,6 +84,8 @@ Caja laberinto.
 
 Usando un makey-makey , soundplant y materiales reciclados, objetos metálicos y conductores, plastilina conductiva, el cuerpo, se retará a los participantes a crear una interfaz física musical que sea accionada de varias maneras y con distintos objetos y materiales.
 
+http://makeymakey.com/lessons/interactive-room-challenge/
+
 -----
 
 

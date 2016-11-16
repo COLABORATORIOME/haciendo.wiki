@@ -1,16 +1,19 @@
 # ACTIVIDADES
 
-## laboratorio de reciclado y prototipado rápido
+## Laboratorio de reciclado y prototipado rápido
 
-Usando botellas pet o cajas de tetra-pak se retará a los asistentes a crear objetos con estos materiales a partir de ejemplos y referentes o creaciones propias que pueden desencadenar en nuevos usos de estos materiales.  
+Usando botellas pet y/o cajas de tetra-pak se retará a los asistentes a crear objetos con estos materiales a partir de ejemplos y referentes o creaciones propias que pueden desencadenar en nuevos usos de estos materiales.  
 
 ## Contenidos 
 
 Con una simple explicación y mostrando algunos ejemplos se entregan los materiales y herramientas para que los participantes construyan objetos.
 
+Introducción (5m).  Muestra de ejemplo y explicación de la actividad
+Ensamble de piezas (20m / 40m).
+
 # REFERENTES
 
-dispensador para comida de mascotas.
+Dispensador para comida de mascotas.
 
 ![](http://www.pawbuzz.com/wp-content/uploads/sites/551/2015/03/OBN-DIY-Plastic-Bottle-Pet-Feeder.jpg)
 

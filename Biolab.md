@@ -66,5 +66,34 @@ Materiales:
 Gaudilabs http://www.gaudi.ch/GaudiLabs/
 Open source hardware http://openhardware.science/gosh-manifesto/
 
+-----
+
+# Referentes 3D 
+
+http://www.thingiverse.com/thing:92355
+
+Stirplate
+ 
+http://www.thingiverse.com/thing:1663540
+http://www.thingiverse.com/thing:1114571 
+
+
+Microscope
+
+http://www.thingiverse.com/thing:92355/#files
+
+http://www.thingiverse.com/thing:178t047 
+
+
+Test tube rack
+
+http://www.thingiverse.com/thing:312313 
+
+http://www.thingiverse.com/thing:775681 
+
+
+
+
+
 
 
